@@ -1,0 +1,4912 @@
+[
+    {
+        "timestamp": "2025-09-13T20:17:43.141126",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.9,
+        "network_io": 96481104,
+        "active_ue_count": 0,
+        "throughput_mbps": 67.05415636131502,
+        "latency_ms": 16.34876615514952,
+        "packet_loss_percent": 0.12099242993631132
+    },
+    {
+        "timestamp": "2025-09-13T20:22:00.014187",
+        "cpu_usage": 1.0,
+        "memory_usage": 49.4,
+        "network_io": 100046471,
+        "active_ue_count": 0,
+        "throughput_mbps": 184.9695795748525,
+        "latency_ms": 16.583944698530445,
+        "packet_loss_percent": 4.6041403969330394
+    },
+    {
+        "timestamp": "2025-09-13T20:22:15.526219",
+        "cpu_usage": 0.0,
+        "memory_usage": 49.4,
+        "network_io": 100094509,
+        "active_ue_count": 0,
+        "throughput_mbps": 49.227188524876745,
+        "latency_ms": 10.708041331524502,
+        "packet_loss_percent": 3.124792126038577
+    },
+    {
+        "timestamp": "2025-09-13T20:48:00.464904",
+        "cpu_usage": 2.0,
+        "memory_usage": 43.9,
+        "network_io": 4114194,
+        "active_ue_count": 0,
+        "throughput_mbps": 53.740071309437994,
+        "latency_ms": 16.411557282552938,
+        "packet_loss_percent": 3.237139023936559
+    },
+    {
+        "timestamp": "2025-09-13T20:48:17.991360",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.6,
+        "network_io": 4183835,
+        "active_ue_count": 0,
+        "throughput_mbps": 176.34064780506657,
+        "latency_ms": 2.5672616056486595,
+        "packet_loss_percent": 3.9551983419029133
+    },
+    {
+        "timestamp": "2025-09-13T20:48:33.621036",
+        "cpu_usage": 0.5,
+        "memory_usage": 44.6,
+        "network_io": 4237582,
+        "active_ue_count": 0,
+        "throughput_mbps": 152.81639014424664,
+        "latency_ms": 13.001771820368795,
+        "packet_loss_percent": 1.6249149914341925
+    },
+    {
+        "timestamp": "2025-09-13T20:48:49.297495",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.8,
+        "network_io": 4303749,
+        "active_ue_count": 0,
+        "throughput_mbps": 17.307445588949136,
+        "latency_ms": 8.15261203358413,
+        "packet_loss_percent": 2.2401688772725015
+    },
+    {
+        "timestamp": "2025-09-13T20:49:04.981656",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.9,
+        "network_io": 4351523,
+        "active_ue_count": 0,
+        "throughput_mbps": 185.76771278484043,
+        "latency_ms": 8.204961016005015,
+        "packet_loss_percent": 3.697788407577981
+    },
+    {
+        "timestamp": "2025-09-13T20:49:20.680888",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.0,
+        "network_io": 4406124,
+        "active_ue_count": 0,
+        "throughput_mbps": 172.05499345323756,
+        "latency_ms": 14.94147615028158,
+        "packet_loss_percent": 2.442188885064349
+    },
+    {
+        "timestamp": "2025-09-13T20:49:38.690451",
+        "cpu_usage": 2.1,
+        "memory_usage": 44.5,
+        "network_io": 4464997,
+        "active_ue_count": 0,
+        "throughput_mbps": 36.762865435313486,
+        "latency_ms": 2.8284195488409942,
+        "packet_loss_percent": 1.6516442602580845
+    },
+    {
+        "timestamp": "2025-09-13T20:49:54.449206",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.2,
+        "network_io": 4539863,
+        "active_ue_count": 0,
+        "throughput_mbps": 11.47037080683942,
+        "latency_ms": 15.54449405248437,
+        "packet_loss_percent": 1.1662872789318128
+    },
+    {
+        "timestamp": "2025-09-13T20:50:10.186712",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.3,
+        "network_io": 4588506,
+        "active_ue_count": 0,
+        "throughput_mbps": 46.18680392572695,
+        "latency_ms": 9.53669690878956,
+        "packet_loss_percent": 1.1046290969197563
+    },
+    {
+        "timestamp": "2025-09-17T19:56:47.517350",
+        "cpu_usage": 23.7,
+        "memory_usage": 38.5,
+        "network_io": 206770,
+        "active_ue_count": 0,
+        "throughput_mbps": 98.35268274201798,
+        "latency_ms": 17.992762816974963,
+        "packet_loss_percent": 3.20634859262434
+    },
+    {
+        "timestamp": "2025-09-17T20:08:41.040249",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.1,
+        "network_io": 2875324,
+        "active_ue_count": 0,
+        "throughput_mbps": 88.12865998146403,
+        "latency_ms": 1.4005627474432303,
+        "packet_loss_percent": 4.556069912878869
+    },
+    {
+        "timestamp": "2025-09-17T20:08:59.169628",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.2,
+        "network_io": 2934168,
+        "active_ue_count": 0,
+        "throughput_mbps": 43.83439090152397,
+        "latency_ms": 11.360009216377058,
+        "packet_loss_percent": 4.9084948107745285
+    },
+    {
+        "timestamp": "2025-09-17T20:09:16.580903",
+        "cpu_usage": 5.1,
+        "memory_usage": 46.2,
+        "network_io": 3114347,
+        "active_ue_count": 0,
+        "throughput_mbps": 98.29488036750843,
+        "latency_ms": 11.008350785302675,
+        "packet_loss_percent": 1.1067381443463986
+    },
+    {
+        "timestamp": "2025-09-17T20:09:32.064614",
+        "cpu_usage": 5.6,
+        "memory_usage": 46.3,
+        "network_io": 3220794,
+        "active_ue_count": 0,
+        "throughput_mbps": 25.86391646484236,
+        "latency_ms": 7.836058558286936,
+        "packet_loss_percent": 0.09635357667352962
+    },
+    {
+        "timestamp": "2025-09-17T20:09:47.498276",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.3,
+        "network_io": 3285317,
+        "active_ue_count": 0,
+        "throughput_mbps": 114.92256220916752,
+        "latency_ms": 12.835927975628222,
+        "packet_loss_percent": 4.808351520451787
+    },
+    {
+        "timestamp": "2025-09-17T20:10:42.465967",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.9,
+        "network_io": 3446756,
+        "active_ue_count": 0,
+        "throughput_mbps": 198.62136958068336,
+        "latency_ms": 3.0943302335121547,
+        "packet_loss_percent": 1.576274675772729
+    },
+    {
+        "timestamp": "2025-09-17T20:10:57.842669",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.9,
+        "network_io": 3508771,
+        "active_ue_count": 0,
+        "throughput_mbps": 11.25535698847438,
+        "latency_ms": 9.93288335643751,
+        "packet_loss_percent": 0.12681937706108037
+    },
+    {
+        "timestamp": "2025-09-17T20:11:31.368434",
+        "cpu_usage": 2.0,
+        "memory_usage": 46.6,
+        "network_io": 3627101,
+        "active_ue_count": 0,
+        "throughput_mbps": 191.51894240175096,
+        "latency_ms": 8.762740343802417,
+        "packet_loss_percent": 4.350317770801953
+    },
+    {
+        "timestamp": "2025-09-17T20:11:44.950975",
+        "cpu_usage": 2.5,
+        "memory_usage": 46.6,
+        "network_io": 3677966,
+        "active_ue_count": 0,
+        "throughput_mbps": 56.82606042248775,
+        "latency_ms": 13.304991031705962,
+        "packet_loss_percent": 3.731110639122312
+    },
+    {
+        "timestamp": "2025-09-17T20:11:58.475417",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.6,
+        "network_io": 3717523,
+        "active_ue_count": 0,
+        "throughput_mbps": 180.55251213743693,
+        "latency_ms": 13.901670074177094,
+        "packet_loss_percent": 2.086059829086042
+    },
+    {
+        "timestamp": "2025-09-17T20:13:04.849269",
+        "cpu_usage": 4.6,
+        "memory_usage": 46.6,
+        "network_io": 3907609,
+        "active_ue_count": 0,
+        "throughput_mbps": 33456.0,
+        "latency_ms": 8.304766552739867,
+        "packet_loss_percent": 2.3163404480597976
+    },
+    {
+        "timestamp": "2025-09-17T20:13:23.603654",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.7,
+        "network_io": 3976568,
+        "active_ue_count": 0,
+        "throughput_mbps": 13701.0,
+        "latency_ms": 4.031941471588724,
+        "packet_loss_percent": 0.6054561994496249
+    },
+    {
+        "timestamp": "2025-09-17T20:13:42.304813",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.8,
+        "network_io": 4041037,
+        "active_ue_count": 0,
+        "throughput_mbps": 25409.0,
+        "latency_ms": 5.388850248069853,
+        "packet_loss_percent": 3.2387473213396283
+    },
+    {
+        "timestamp": "2025-09-17T20:14:00.952508",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.8,
+        "network_io": 4111683,
+        "active_ue_count": 0,
+        "throughput_mbps": 20818.0,
+        "latency_ms": 6.096942070271356,
+        "packet_loss_percent": 4.215729381633662
+    },
+    {
+        "timestamp": "2025-09-17T20:14:19.612266",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.5,
+        "network_io": 4177432,
+        "active_ue_count": 0,
+        "throughput_mbps": 21659.0,
+        "latency_ms": 9.847987627319878,
+        "packet_loss_percent": 3.3598033411038983
+    },
+    {
+        "timestamp": "2025-09-17T20:14:38.229029",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.5,
+        "network_io": 4244598,
+        "active_ue_count": 0,
+        "throughput_mbps": 20798.0,
+        "latency_ms": 5.604813908030626,
+        "packet_loss_percent": 0.03807570180719255
+    },
+    {
+        "timestamp": "2025-09-17T20:17:00.709190",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.9,
+        "network_io": 4935515,
+        "active_ue_count": 0,
+        "throughput_mbps": 21136.0,
+        "latency_ms": 2.440218771542631,
+        "packet_loss_percent": 0.32637449003349306
+    },
+    {
+        "timestamp": "2025-09-17T20:17:19.425947",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 5001742,
+        "active_ue_count": 0,
+        "throughput_mbps": 20956.0,
+        "latency_ms": 12.310426187815704,
+        "packet_loss_percent": 0.6405810681879809
+    },
+    {
+        "timestamp": "2025-09-17T20:17:38.289607",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.0,
+        "network_io": 5065669,
+        "active_ue_count": 0,
+        "throughput_mbps": 16103.0,
+        "latency_ms": 17.296588847487094,
+        "packet_loss_percent": 4.499702986062531
+    },
+    {
+        "timestamp": "2025-09-17T20:17:57.204657",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 5131454,
+        "active_ue_count": 0,
+        "throughput_mbps": 14021.0,
+        "latency_ms": 18.17469783580582,
+        "packet_loss_percent": 2.3050095242082005
+    },
+    {
+        "timestamp": "2025-09-17T20:18:16.041769",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 5184537,
+        "active_ue_count": 0,
+        "throughput_mbps": 15474.0,
+        "latency_ms": 17.26547112709131,
+        "packet_loss_percent": 3.405310014386078
+    },
+    {
+        "timestamp": "2025-09-17T20:18:34.931886",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.0,
+        "network_io": 5251862,
+        "active_ue_count": 0,
+        "throughput_mbps": 13996.0,
+        "latency_ms": 13.430767947923975,
+        "packet_loss_percent": 4.738362857097823
+    },
+    {
+        "timestamp": "2025-09-17T20:18:53.645092",
+        "cpu_usage": 1.6,
+        "memory_usage": 47.0,
+        "network_io": 5321467,
+        "active_ue_count": 0,
+        "throughput_mbps": 15174.0,
+        "latency_ms": 16.838400382071242,
+        "packet_loss_percent": 0.922386739206647
+    },
+    {
+        "timestamp": "2025-09-17T20:19:12.520684",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.0,
+        "network_io": 5388574,
+        "active_ue_count": 0,
+        "throughput_mbps": 15612.0,
+        "latency_ms": 1.736636173460285,
+        "packet_loss_percent": 3.055697658431998
+    },
+    {
+        "timestamp": "2025-09-17T20:19:31.401648",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 5457386,
+        "active_ue_count": 0,
+        "throughput_mbps": 19254.0,
+        "latency_ms": 8.280590018246489,
+        "packet_loss_percent": 1.5036165140746627
+    },
+    {
+        "timestamp": "2025-09-17T20:19:50.271513",
+        "cpu_usage": 2.0,
+        "memory_usage": 47.0,
+        "network_io": 5524877,
+        "active_ue_count": 0,
+        "throughput_mbps": 21313.0,
+        "latency_ms": 3.1995998519393267,
+        "packet_loss_percent": 2.4468614486615436
+    },
+    {
+        "timestamp": "2025-09-17T20:20:08.939093",
+        "cpu_usage": 12.5,
+        "memory_usage": 47.1,
+        "network_io": 5737857,
+        "active_ue_count": 0,
+        "throughput_mbps": 32752.0,
+        "latency_ms": 11.168089366153307,
+        "packet_loss_percent": 3.5309835721170795
+    },
+    {
+        "timestamp": "2025-09-17T20:20:27.486890",
+        "cpu_usage": 2.0,
+        "memory_usage": 47.0,
+        "network_io": 5928866,
+        "active_ue_count": 0,
+        "throughput_mbps": 32993.0,
+        "latency_ms": 9.94936130605724,
+        "packet_loss_percent": 2.0644623489516736
+    },
+    {
+        "timestamp": "2025-09-17T20:20:46.076825",
+        "cpu_usage": 6.5,
+        "memory_usage": 47.0,
+        "network_io": 6099338,
+        "active_ue_count": 0,
+        "throughput_mbps": 20474.0,
+        "latency_ms": 3.7590026424853074,
+        "packet_loss_percent": 3.373255196228308
+    },
+    {
+        "timestamp": "2025-09-17T20:21:04.739380",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 6158444,
+        "active_ue_count": 0,
+        "throughput_mbps": 23969.0,
+        "latency_ms": 12.10656221534045,
+        "packet_loss_percent": 3.9996960316060153
+    },
+    {
+        "timestamp": "2025-09-17T20:21:23.295005",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.0,
+        "network_io": 6227323,
+        "active_ue_count": 0,
+        "throughput_mbps": 27006.0,
+        "latency_ms": 10.195401279131785,
+        "packet_loss_percent": 0.3645605041336136
+    },
+    {
+        "timestamp": "2025-09-17T20:21:42.230635",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.0,
+        "network_io": 6293722,
+        "active_ue_count": 0,
+        "throughput_mbps": 13098.0,
+        "latency_ms": 12.825756996544424,
+        "packet_loss_percent": 2.567785787157421
+    },
+    {
+        "timestamp": "2025-09-17T20:22:29.671364",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 6629447,
+        "active_ue_count": 0,
+        "throughput_mbps": 28821.0,
+        "latency_ms": 1.2011908202799249,
+        "packet_loss_percent": 1.9901913404128713
+    },
+    {
+        "timestamp": "2025-09-17T20:30:25.791008",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.7,
+        "network_io": 8235057,
+        "active_ue_count": 0,
+        "throughput_mbps": 33323.0,
+        "latency_ms": 2.721238260704535,
+        "packet_loss_percent": 1.1211163887908515
+    },
+    {
+        "timestamp": "2025-09-17T20:30:44.369277",
+        "cpu_usage": 4.0,
+        "memory_usage": 47.3,
+        "network_io": 8299705,
+        "active_ue_count": 0,
+        "throughput_mbps": 35513.0,
+        "latency_ms": 12.136944543993142,
+        "packet_loss_percent": 3.569165871531885
+    },
+    {
+        "timestamp": "2025-09-17T20:31:02.925142",
+        "cpu_usage": 0.0,
+        "memory_usage": 47.3,
+        "network_io": 8365980,
+        "active_ue_count": 0,
+        "throughput_mbps": 33727.0,
+        "latency_ms": 6.836233288077859,
+        "packet_loss_percent": 2.7093454174897706
+    },
+    {
+        "timestamp": "2025-09-17T20:31:21.510409",
+        "cpu_usage": 0.0,
+        "memory_usage": 47.3,
+        "network_io": 8432912,
+        "active_ue_count": 0,
+        "throughput_mbps": 32378.0,
+        "latency_ms": 7.766584265472314,
+        "packet_loss_percent": 3.6869420714039007
+    },
+    {
+        "timestamp": "2025-09-17T20:31:40.051287",
+        "cpu_usage": 0.0,
+        "memory_usage": 47.3,
+        "network_io": 8499911,
+        "active_ue_count": 0,
+        "throughput_mbps": 35053.0,
+        "latency_ms": 8.59357137016216,
+        "packet_loss_percent": 1.0615882097584444
+    },
+    {
+        "timestamp": "2025-09-17T20:31:58.608007",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.2,
+        "network_io": 8570132,
+        "active_ue_count": 0,
+        "throughput_mbps": 33277.0,
+        "latency_ms": 5.5464532083895355,
+        "packet_loss_percent": 0.9193722458116416
+    },
+    {
+        "timestamp": "2025-09-17T20:32:17.177461",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.2,
+        "network_io": 8630387,
+        "active_ue_count": 0,
+        "throughput_mbps": 32905.0,
+        "latency_ms": 10.40064986605109,
+        "packet_loss_percent": 3.7956740487258744
+    },
+    {
+        "timestamp": "2025-09-17T20:32:35.724076",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.3,
+        "network_io": 8681846,
+        "active_ue_count": 0,
+        "throughput_mbps": 35129.0,
+        "latency_ms": 8.044245663803123,
+        "packet_loss_percent": 1.9808409403588467
+    },
+    {
+        "timestamp": "2025-09-17T20:32:54.286064",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.4,
+        "network_io": 8745781,
+        "active_ue_count": 0,
+        "throughput_mbps": 35876.0,
+        "latency_ms": 6.864374728816495,
+        "packet_loss_percent": 0.15279247137683194
+    },
+    {
+        "timestamp": "2025-09-17T20:33:12.949443",
+        "cpu_usage": 0.0,
+        "memory_usage": 47.3,
+        "network_io": 8813090,
+        "active_ue_count": 0,
+        "throughput_mbps": 33548.0,
+        "latency_ms": 4.730716564559044,
+        "packet_loss_percent": 0.7814919268570547
+    },
+    {
+        "timestamp": "2025-09-17T20:33:31.472509",
+        "cpu_usage": 0.0,
+        "memory_usage": 47.3,
+        "network_io": 8879343,
+        "active_ue_count": 0,
+        "throughput_mbps": 30725.0,
+        "latency_ms": 2.9397227313946717,
+        "packet_loss_percent": 1.0337419197742022
+    },
+    {
+        "timestamp": "2025-09-17T20:33:50.051553",
+        "cpu_usage": 48.7,
+        "memory_usage": 48.4,
+        "network_io": 8946841,
+        "active_ue_count": 0,
+        "throughput_mbps": 31083.0,
+        "latency_ms": 3.391589413982301,
+        "packet_loss_percent": 0.722112093975163
+    },
+    {
+        "timestamp": "2025-09-17T20:34:08.675298",
+        "cpu_usage": 51.0,
+        "memory_usage": 52.1,
+        "network_io": 9018597,
+        "active_ue_count": 0,
+        "throughput_mbps": 25315.0,
+        "latency_ms": 2.24423353182145,
+        "packet_loss_percent": 2.487517266974308
+    },
+    {
+        "timestamp": "2025-09-17T20:34:27.375506",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.1,
+        "network_io": 9081131,
+        "active_ue_count": 0,
+        "throughput_mbps": 27535.0,
+        "latency_ms": 3.373127718763434,
+        "packet_loss_percent": 3.852850623503745
+    },
+    {
+        "timestamp": "2025-09-17T20:34:46.007772",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.9,
+        "network_io": 9132314,
+        "active_ue_count": 0,
+        "throughput_mbps": 31964.0,
+        "latency_ms": 9.49830069611323,
+        "packet_loss_percent": 2.7976256459409266
+    },
+    {
+        "timestamp": "2025-09-17T20:35:04.656648",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.7,
+        "network_io": 9200858,
+        "active_ue_count": 0,
+        "throughput_mbps": 34286.0,
+        "latency_ms": 17.86045999129501,
+        "packet_loss_percent": 4.195843361360429
+    },
+    {
+        "timestamp": "2025-09-17T20:35:51.562960",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.7,
+        "network_io": 9538394,
+        "active_ue_count": 0,
+        "throughput_mbps": 33284.0,
+        "latency_ms": 2.700661817563641,
+        "packet_loss_percent": 0.7095136328326457
+    },
+    {
+        "timestamp": "2025-09-17T20:36:38.809143",
+        "cpu_usage": 2.1,
+        "memory_usage": 49.0,
+        "network_io": 9880374,
+        "active_ue_count": 0,
+        "throughput_mbps": 32460.0,
+        "latency_ms": 5.578587780336408,
+        "packet_loss_percent": 3.6851386796969177
+    },
+    {
+        "timestamp": "2025-09-17T20:37:25.725152",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.0,
+        "network_io": 10190209,
+        "active_ue_count": 0,
+        "throughput_mbps": 28926.0,
+        "latency_ms": 8.57544555321634,
+        "packet_loss_percent": 0.31815264550104805
+    },
+    {
+        "timestamp": "2025-09-17T20:38:13.220777",
+        "cpu_usage": 24.6,
+        "memory_usage": 59.5,
+        "network_io": 11043991,
+        "active_ue_count": 0,
+        "throughput_mbps": 24171.0,
+        "latency_ms": 12.939976489711983,
+        "packet_loss_percent": 3.6332491353183105
+    },
+    {
+        "timestamp": "2025-09-17T20:39:00.854090",
+        "cpu_usage": 0.5,
+        "memory_usage": 61.4,
+        "network_io": 11406570,
+        "active_ue_count": 0,
+        "throughput_mbps": 26480.0,
+        "latency_ms": 1.8488449318625517,
+        "packet_loss_percent": 3.9597725116973064
+    },
+    {
+        "timestamp": "2025-09-17T20:39:48.251686",
+        "cpu_usage": 0.5,
+        "memory_usage": 60.5,
+        "network_io": 11753246,
+        "active_ue_count": 0,
+        "throughput_mbps": 23099.0,
+        "latency_ms": 17.253317309497227,
+        "packet_loss_percent": 3.574842748808609
+    },
+    {
+        "timestamp": "2025-09-17T20:40:35.384206",
+        "cpu_usage": 1.5,
+        "memory_usage": 60.2,
+        "network_io": 12082198,
+        "active_ue_count": 0,
+        "throughput_mbps": 25847.0,
+        "latency_ms": 15.14733132388876,
+        "packet_loss_percent": 2.3366495991184753
+    },
+    {
+        "timestamp": "2025-09-17T20:41:22.602171",
+        "cpu_usage": 0.5,
+        "memory_usage": 60.9,
+        "network_io": 12416139,
+        "active_ue_count": 0,
+        "throughput_mbps": 27353.0,
+        "latency_ms": 19.20497587214152,
+        "packet_loss_percent": 4.852985825695827
+    },
+    {
+        "timestamp": "2025-09-17T20:42:09.688237",
+        "cpu_usage": 1.0,
+        "memory_usage": 60.9,
+        "network_io": 12752097,
+        "active_ue_count": 0,
+        "throughput_mbps": 22542.0,
+        "latency_ms": 11.971445839840692,
+        "packet_loss_percent": 1.4799305587166383
+    },
+    {
+        "timestamp": "2025-09-17T20:42:56.796765",
+        "cpu_usage": 36.9,
+        "memory_usage": 60.5,
+        "network_io": 13069112,
+        "active_ue_count": 0,
+        "throughput_mbps": 25699.0,
+        "latency_ms": 19.105590974473017,
+        "packet_loss_percent": 2.659798969483979
+    },
+    {
+        "timestamp": "2025-09-17T20:43:43.943020",
+        "cpu_usage": 1.0,
+        "memory_usage": 60.5,
+        "network_io": 13415473,
+        "active_ue_count": 0,
+        "throughput_mbps": 26842.0,
+        "latency_ms": 11.421405973652082,
+        "packet_loss_percent": 3.0155778259925476
+    },
+    {
+        "timestamp": "2025-09-17T20:44:30.960014",
+        "cpu_usage": 4.0,
+        "memory_usage": 60.2,
+        "network_io": 13750779,
+        "active_ue_count": 0,
+        "throughput_mbps": 21588.0,
+        "latency_ms": 14.8643395524737,
+        "packet_loss_percent": 3.7968115807639125
+    },
+    {
+        "timestamp": "2025-09-17T20:45:18.040260",
+        "cpu_usage": 2.5,
+        "memory_usage": 59.4,
+        "network_io": 14076889,
+        "active_ue_count": 0,
+        "throughput_mbps": 26003.0,
+        "latency_ms": 2.0474167709865627,
+        "packet_loss_percent": 1.4112503444127533
+    },
+    {
+        "timestamp": "2025-09-17T20:46:05.200040",
+        "cpu_usage": 99.4,
+        "memory_usage": 73.7,
+        "network_io": 149618037,
+        "active_ue_count": 0,
+        "throughput_mbps": 24743.0,
+        "latency_ms": 18.609172421107427,
+        "packet_loss_percent": 3.548353865508017
+    },
+    {
+        "timestamp": "2025-09-17T20:46:52.487468",
+        "cpu_usage": 1.0,
+        "memory_usage": 60.4,
+        "network_io": 192352046,
+        "active_ue_count": 0,
+        "throughput_mbps": 24479.0,
+        "latency_ms": 9.634409491190437,
+        "packet_loss_percent": 3.3332320111640055
+    },
+    {
+        "timestamp": "2025-09-17T20:47:34.539807",
+        "cpu_usage": 100.0,
+        "memory_usage": 62.3,
+        "network_io": 268750586,
+        "active_ue_count": 0,
+        "throughput_mbps": 26.620790856309885,
+        "latency_ms": 8.46475178044089,
+        "packet_loss_percent": 3.0485186577909684
+    },
+    {
+        "timestamp": "2025-09-17T20:48:21.819091",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.5,
+        "network_io": 343996621,
+        "active_ue_count": 0,
+        "throughput_mbps": 14331.0,
+        "latency_ms": 15.259658937420099,
+        "packet_loss_percent": 1.6515768876034531
+    },
+    {
+        "timestamp": "2025-09-17T20:49:09.145450",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.6,
+        "network_io": 344325646,
+        "active_ue_count": 0,
+        "throughput_mbps": 22811.0,
+        "latency_ms": 15.632782985520723,
+        "packet_loss_percent": 4.948839147728327
+    },
+    {
+        "timestamp": "2025-09-17T20:49:56.503155",
+        "cpu_usage": 2.1,
+        "memory_usage": 49.7,
+        "network_io": 344648031,
+        "active_ue_count": 0,
+        "throughput_mbps": 23964.0,
+        "latency_ms": 12.85980132184203,
+        "packet_loss_percent": 0.21604032417566754
+    },
+    {
+        "timestamp": "2025-09-17T20:50:43.637233",
+        "cpu_usage": 1.0,
+        "memory_usage": 49.9,
+        "network_io": 384188144,
+        "active_ue_count": 0,
+        "throughput_mbps": 20350.0,
+        "latency_ms": 15.22609115355857,
+        "packet_loss_percent": 3.8606009406331965
+    },
+    {
+        "timestamp": "2025-09-17T20:51:31.048855",
+        "cpu_usage": 1.0,
+        "memory_usage": 49.9,
+        "network_io": 384516382,
+        "active_ue_count": 0,
+        "throughput_mbps": 25280.0,
+        "latency_ms": 16.10868111694009,
+        "packet_loss_percent": 0.0673255205788581
+    },
+    {
+        "timestamp": "2025-09-17T20:52:18.133178",
+        "cpu_usage": 6.1,
+        "memory_usage": 50.6,
+        "network_io": 384842951,
+        "active_ue_count": 0,
+        "throughput_mbps": 21034.0,
+        "latency_ms": 12.776558004971198,
+        "packet_loss_percent": 2.9959440649151823
+    },
+    {
+        "timestamp": "2025-09-17T20:53:00.744092",
+        "cpu_usage": 100.0,
+        "memory_usage": 62.7,
+        "network_io": 561945198,
+        "active_ue_count": 0,
+        "throughput_mbps": 85.02032163423623,
+        "latency_ms": 7.516222196368232,
+        "packet_loss_percent": 1.6124260759473508
+    },
+    {
+        "timestamp": "2025-09-17T20:53:48.478783",
+        "cpu_usage": 56.6,
+        "memory_usage": 62.7,
+        "network_io": 778256082,
+        "active_ue_count": 0,
+        "throughput_mbps": 19653.0,
+        "latency_ms": 2.564051207189003,
+        "packet_loss_percent": 3.3044845647774235
+    },
+    {
+        "timestamp": "2025-09-17T20:54:35.924783",
+        "cpu_usage": 48.7,
+        "memory_usage": 62.9,
+        "network_io": 778582227,
+        "active_ue_count": 0,
+        "throughput_mbps": 20209.0,
+        "latency_ms": 9.306429070754874,
+        "packet_loss_percent": 2.9166961831318177
+    },
+    {
+        "timestamp": "2025-09-17T20:55:33.089536",
+        "cpu_usage": 50.3,
+        "memory_usage": 63.8,
+        "network_io": 778942755,
+        "active_ue_count": 0,
+        "throughput_mbps": 17885.0,
+        "latency_ms": 16.15294365249803,
+        "packet_loss_percent": 1.9600467382026798
+    },
+    {
+        "timestamp": "2025-09-17T20:56:20.517812",
+        "cpu_usage": 49.5,
+        "memory_usage": 63.2,
+        "network_io": 779273433,
+        "active_ue_count": 0,
+        "throughput_mbps": 22421.0,
+        "latency_ms": 3.6945607471150423,
+        "packet_loss_percent": 1.8795970455279565
+    },
+    {
+        "timestamp": "2025-09-17T20:57:07.908399",
+        "cpu_usage": 50.0,
+        "memory_usage": 63.6,
+        "network_io": 779604433,
+        "active_ue_count": 0,
+        "throughput_mbps": 16831.0,
+        "latency_ms": 7.386009989444072,
+        "packet_loss_percent": 4.349764896677543
+    },
+    {
+        "timestamp": "2025-09-17T20:57:50.847854",
+        "cpu_usage": 100.0,
+        "memory_usage": 75.6,
+        "network_io": 868835492,
+        "active_ue_count": 0,
+        "throughput_mbps": 72.38171570830573,
+        "latency_ms": 12.374714158538437,
+        "packet_loss_percent": 1.3766854325572264
+    },
+    {
+        "timestamp": "2025-09-17T20:58:38.720523",
+        "cpu_usage": 87.2,
+        "memory_usage": 75.6,
+        "network_io": 1435221082,
+        "active_ue_count": 0,
+        "throughput_mbps": 18962.0,
+        "latency_ms": 18.975665968216724,
+        "packet_loss_percent": 1.1082608450666143
+    },
+    {
+        "timestamp": "2025-09-17T20:59:26.119645",
+        "cpu_usage": 50.8,
+        "memory_usage": 75.8,
+        "network_io": 1566017761,
+        "active_ue_count": 0,
+        "throughput_mbps": 22906.0,
+        "latency_ms": 17.633924159633665,
+        "packet_loss_percent": 4.923791122889962
+    },
+    {
+        "timestamp": "2025-09-17T21:00:13.364235",
+        "cpu_usage": 50.8,
+        "memory_usage": 76.0,
+        "network_io": 1566358893,
+        "active_ue_count": 0,
+        "throughput_mbps": 29202.0,
+        "latency_ms": 10.474264591096132,
+        "packet_loss_percent": 1.3932085787133612
+    },
+    {
+        "timestamp": "2025-09-17T21:01:00.564295",
+        "cpu_usage": 50.8,
+        "memory_usage": 75.6,
+        "network_io": 1566696432,
+        "active_ue_count": 0,
+        "throughput_mbps": 30466.0,
+        "latency_ms": 9.675442983103373,
+        "packet_loss_percent": 0.059307898397636394
+    },
+    {
+        "timestamp": "2025-09-17T21:01:47.674508",
+        "cpu_usage": 50.8,
+        "memory_usage": 75.8,
+        "network_io": 1567012464,
+        "active_ue_count": 0,
+        "throughput_mbps": 30161.0,
+        "latency_ms": 13.007403637464401,
+        "packet_loss_percent": 1.114492449220501
+    },
+    {
+        "timestamp": "2025-09-17T21:02:34.983111",
+        "cpu_usage": 50.3,
+        "memory_usage": 76.7,
+        "network_io": 1567350343,
+        "active_ue_count": 0,
+        "throughput_mbps": 30252.0,
+        "latency_ms": 5.8639440079635445,
+        "packet_loss_percent": 0.3852131884427573
+    },
+    {
+        "timestamp": "2025-09-17T21:03:17.314135",
+        "cpu_usage": 91.2,
+        "memory_usage": 86.9,
+        "network_io": 1911786098,
+        "active_ue_count": 0,
+        "throughput_mbps": 37.65139346301852,
+        "latency_ms": 10.177037727822599,
+        "packet_loss_percent": 4.354591974376913
+    },
+    {
+        "timestamp": "2025-09-17T21:04:04.993624",
+        "cpu_usage": 80.0,
+        "memory_usage": 87.0,
+        "network_io": 2746117049,
+        "active_ue_count": 0,
+        "throughput_mbps": 30422.0,
+        "latency_ms": 17.338867295417415,
+        "packet_loss_percent": 0.2945671143935341
+    },
+    {
+        "timestamp": "2025-09-17T21:04:52.187056",
+        "cpu_usage": 50.8,
+        "memory_usage": 86.7,
+        "network_io": 2746459275,
+        "active_ue_count": 0,
+        "throughput_mbps": 28684.0,
+        "latency_ms": 3.4985866172419184,
+        "packet_loss_percent": 1.9662367319637801
+    },
+    {
+        "timestamp": "2025-09-17T21:05:39.449270",
+        "cpu_usage": 54.9,
+        "memory_usage": 87.0,
+        "network_io": 2746786655,
+        "active_ue_count": 0,
+        "throughput_mbps": 24799.0,
+        "latency_ms": 19.656701971522608,
+        "packet_loss_percent": 0.7971980891688268
+    },
+    {
+        "timestamp": "2025-09-17T21:06:27.025296",
+        "cpu_usage": 48.5,
+        "memory_usage": 87.0,
+        "network_io": 2747106101,
+        "active_ue_count": 0,
+        "throughput_mbps": 19856.0,
+        "latency_ms": 5.698341544649856,
+        "packet_loss_percent": 2.1407985273776156
+    },
+    {
+        "timestamp": "2025-09-17T21:07:14.457774",
+        "cpu_usage": 51.0,
+        "memory_usage": 86.6,
+        "network_io": 2747439307,
+        "active_ue_count": 0,
+        "throughput_mbps": 31217.0,
+        "latency_ms": 3.8655294891278476,
+        "packet_loss_percent": 0.13028648222938088
+    },
+    {
+        "timestamp": "2025-09-17T21:08:01.687853",
+        "cpu_usage": 51.0,
+        "memory_usage": 87.6,
+        "network_io": 2747766126,
+        "active_ue_count": 0,
+        "throughput_mbps": 31272.0,
+        "latency_ms": 14.083893921672942,
+        "packet_loss_percent": 1.0925313788871298
+    },
+    {
+        "timestamp": "2025-09-17T21:08:49.059186",
+        "cpu_usage": 50.5,
+        "memory_usage": 49.4,
+        "network_io": 2748108737,
+        "active_ue_count": 0,
+        "throughput_mbps": 19279.0,
+        "latency_ms": 2.432081416336141,
+        "packet_loss_percent": 3.424502009163381
+    },
+    {
+        "timestamp": "2025-09-17T21:09:36.659892",
+        "cpu_usage": 49.7,
+        "memory_usage": 49.5,
+        "network_io": 2748441645,
+        "active_ue_count": 0,
+        "throughput_mbps": 23139.0,
+        "latency_ms": 5.373800775825385,
+        "packet_loss_percent": 0.6257101333357273
+    },
+    {
+        "timestamp": "2025-09-17T21:10:19.201378",
+        "cpu_usage": 97.3,
+        "memory_usage": 62.1,
+        "network_io": 2776298458,
+        "active_ue_count": 0,
+        "throughput_mbps": 47.238131528458574,
+        "latency_ms": 5.246703584079871,
+        "packet_loss_percent": 2.821808452992442
+    },
+    {
+        "timestamp": "2025-09-17T21:11:01.852425",
+        "cpu_usage": 98.5,
+        "memory_usage": 62.2,
+        "network_io": 3056061665,
+        "active_ue_count": 0,
+        "throughput_mbps": 14.723003639948331,
+        "latency_ms": 1.193465220553077,
+        "packet_loss_percent": 4.955969343959385
+    },
+    {
+        "timestamp": "2025-09-17T21:11:49.549513",
+        "cpu_usage": 51.0,
+        "memory_usage": 62.1,
+        "network_io": 3142133254,
+        "active_ue_count": 0,
+        "throughput_mbps": 32227.0,
+        "latency_ms": 12.509008215680037,
+        "packet_loss_percent": 0.6263990925916385
+    },
+    {
+        "timestamp": "2025-09-17T21:12:36.721686",
+        "cpu_usage": 48.9,
+        "memory_usage": 62.0,
+        "network_io": 3142453977,
+        "active_ue_count": 0,
+        "throughput_mbps": 30385.0,
+        "latency_ms": 18.92507583055274,
+        "packet_loss_percent": 2.0290023167210105
+    },
+    {
+        "timestamp": "2025-09-17T21:13:23.857982",
+        "cpu_usage": 50.8,
+        "memory_usage": 62.1,
+        "network_io": 3142793990,
+        "active_ue_count": 0,
+        "throughput_mbps": 30894.0,
+        "latency_ms": 13.701733959873284,
+        "packet_loss_percent": 2.132527196219776
+    },
+    {
+        "timestamp": "2025-09-17T21:14:11.174851",
+        "cpu_usage": 51.0,
+        "memory_usage": 62.2,
+        "network_io": 3143119866,
+        "active_ue_count": 0,
+        "throughput_mbps": 25359.0,
+        "latency_ms": 3.3072294245303606,
+        "packet_loss_percent": 3.571580334490227
+    },
+    {
+        "timestamp": "2025-09-17T21:14:58.482654",
+        "cpu_usage": 51.5,
+        "memory_usage": 62.1,
+        "network_io": 3143434564,
+        "active_ue_count": 0,
+        "throughput_mbps": 30806.0,
+        "latency_ms": 15.16525137423911,
+        "packet_loss_percent": 4.2367580925213355
+    },
+    {
+        "timestamp": "2025-09-17T21:15:40.686677",
+        "cpu_usage": 94.0,
+        "memory_usage": 75.0,
+        "network_io": 3230741423,
+        "active_ue_count": 0,
+        "throughput_mbps": 45.11323641574981,
+        "latency_ms": 19.888449763888843,
+        "packet_loss_percent": 0.7296856049950678
+    },
+    {
+        "timestamp": "2025-09-17T21:16:23.290591",
+        "cpu_usage": 98.0,
+        "memory_usage": 75.0,
+        "network_io": 3788590598,
+        "active_ue_count": 0,
+        "throughput_mbps": 52.70989215864644,
+        "latency_ms": 9.117953831266371,
+        "packet_loss_percent": 4.051390676838721
+    },
+    {
+        "timestamp": "2025-09-17T21:17:10.473643",
+        "cpu_usage": 50.8,
+        "memory_usage": 75.2,
+        "network_io": 3929808290,
+        "active_ue_count": 0,
+        "throughput_mbps": 31123.0,
+        "latency_ms": 5.245410141340903,
+        "packet_loss_percent": 2.950325803965807
+    },
+    {
+        "timestamp": "2025-09-17T21:17:57.548047",
+        "cpu_usage": 51.0,
+        "memory_usage": 75.3,
+        "network_io": 3930122109,
+        "active_ue_count": 0,
+        "throughput_mbps": 26744.0,
+        "latency_ms": 17.305911473372976,
+        "packet_loss_percent": 1.3782336061369311
+    },
+    {
+        "timestamp": "2025-09-17T21:18:44.806891",
+        "cpu_usage": 50.8,
+        "memory_usage": 75.3,
+        "network_io": 3930461796,
+        "active_ue_count": 0,
+        "throughput_mbps": 29205.0,
+        "latency_ms": 11.013335756912142,
+        "packet_loss_percent": 2.112198448514881
+    },
+    {
+        "timestamp": "2025-09-17T21:19:31.942191",
+        "cpu_usage": 51.0,
+        "memory_usage": 75.5,
+        "network_io": 3930804526,
+        "active_ue_count": 0,
+        "throughput_mbps": 31394.0,
+        "latency_ms": 9.165745295812577,
+        "packet_loss_percent": 3.1867734012437303
+    },
+    {
+        "timestamp": "2025-09-17T21:20:19.118267",
+        "cpu_usage": 51.3,
+        "memory_usage": 75.4,
+        "network_io": 3931119125,
+        "active_ue_count": 0,
+        "throughput_mbps": 29990.0,
+        "latency_ms": 1.1034832184613852,
+        "packet_loss_percent": 3.9444309674380578
+    },
+    {
+        "timestamp": "2025-09-17T21:21:01.461140",
+        "cpu_usage": 96.5,
+        "memory_usage": 87.6,
+        "network_io": 4047200401,
+        "active_ue_count": 0,
+        "throughput_mbps": 106.72584291838581,
+        "latency_ms": 19.4473184698196,
+        "packet_loss_percent": 0.38465630712899546
+    },
+    {
+        "timestamp": "2025-09-17T21:21:43.694063",
+        "cpu_usage": 94.5,
+        "memory_usage": 87.6,
+        "network_io": 4879450310,
+        "active_ue_count": 0,
+        "throughput_mbps": 31.2626183139344,
+        "latency_ms": 1.1180822114040256,
+        "packet_loss_percent": 2.1195129762589753
+    },
+    {
+        "timestamp": "2025-09-17T21:22:31.447988",
+        "cpu_usage": 68.9,
+        "memory_usage": 87.4,
+        "network_io": 5110130647,
+        "active_ue_count": 0,
+        "throughput_mbps": 20906.0,
+        "latency_ms": 1.5561590712835134,
+        "packet_loss_percent": 4.22091781450366
+    },
+    {
+        "timestamp": "2025-09-17T21:23:18.972825",
+        "cpu_usage": 51.5,
+        "memory_usage": 87.2,
+        "network_io": 5110443974,
+        "active_ue_count": 0,
+        "throughput_mbps": 21915.0,
+        "latency_ms": 3.533410626076898,
+        "packet_loss_percent": 4.5556369014539
+    },
+    {
+        "timestamp": "2025-09-17T21:24:06.518604",
+        "cpu_usage": 51.8,
+        "memory_usage": 87.3,
+        "network_io": 5110771754,
+        "active_ue_count": 0,
+        "throughput_mbps": 22983.0,
+        "latency_ms": 17.874258039974166,
+        "packet_loss_percent": 1.2246174002145422
+    },
+    {
+        "timestamp": "2025-09-17T21:24:53.853912",
+        "cpu_usage": 46.2,
+        "memory_usage": 87.2,
+        "network_io": 5111100799,
+        "active_ue_count": 0,
+        "throughput_mbps": 22365.0,
+        "latency_ms": 7.907361877897482,
+        "packet_loss_percent": 4.3740174111253785
+    },
+    {
+        "timestamp": "2025-09-17T21:25:41.346479",
+        "cpu_usage": 51.3,
+        "memory_usage": 87.6,
+        "network_io": 5111439573,
+        "active_ue_count": 0,
+        "throughput_mbps": 22628.0,
+        "latency_ms": 17.97921375104609,
+        "packet_loss_percent": 4.812046635802809
+    },
+    {
+        "timestamp": "2025-09-17T21:26:45.348652",
+        "cpu_usage": 4.5,
+        "memory_usage": 48.5,
+        "network_io": 5111837413,
+        "active_ue_count": 0,
+        "throughput_mbps": 29717.0,
+        "latency_ms": 4.381875584514267,
+        "packet_loss_percent": 4.263866760732183
+    },
+    {
+        "timestamp": "2025-09-17T21:27:03.908385",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.3,
+        "network_io": 5111905596,
+        "active_ue_count": 0,
+        "throughput_mbps": 30267.0,
+        "latency_ms": 16.833063922564897,
+        "packet_loss_percent": 4.359054072495515
+    },
+    {
+        "timestamp": "2025-09-17T21:27:22.603132",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.5,
+        "network_io": 5111973461,
+        "active_ue_count": 0,
+        "throughput_mbps": 34086.0,
+        "latency_ms": 11.677396069682452,
+        "packet_loss_percent": 4.01611256867028
+    },
+    {
+        "timestamp": "2025-09-17T21:27:41.189230",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.0,
+        "network_io": 5112037397,
+        "active_ue_count": 0,
+        "throughput_mbps": 30086.0,
+        "latency_ms": 11.024638922398857,
+        "packet_loss_percent": 3.8283944099356706
+    },
+    {
+        "timestamp": "2025-09-17T21:27:59.714073",
+        "cpu_usage": 0.0,
+        "memory_usage": 48.0,
+        "network_io": 5112099692,
+        "active_ue_count": 0,
+        "throughput_mbps": 22248.0,
+        "latency_ms": 19.13182910809749,
+        "packet_loss_percent": 0.7174828322499266
+    },
+    {
+        "timestamp": "2025-09-17T21:28:18.267314",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.2,
+        "network_io": 5112157881,
+        "active_ue_count": 0,
+        "throughput_mbps": 32405.0,
+        "latency_ms": 12.170040288509838,
+        "packet_loss_percent": 0.8700230317596985
+    },
+    {
+        "timestamp": "2025-09-17T21:28:36.827953",
+        "cpu_usage": 0.0,
+        "memory_usage": 48.3,
+        "network_io": 5112220869,
+        "active_ue_count": 0,
+        "throughput_mbps": 34522.0,
+        "latency_ms": 7.497400836139004,
+        "packet_loss_percent": 4.560567201274945
+    },
+    {
+        "timestamp": "2025-09-17T21:28:55.447275",
+        "cpu_usage": 5.1,
+        "memory_usage": 49.0,
+        "network_io": 5112289002,
+        "active_ue_count": 0,
+        "throughput_mbps": 34730.0,
+        "latency_ms": 3.6531368917864064,
+        "packet_loss_percent": 3.0971549727906096
+    },
+    {
+        "timestamp": "2025-09-17T21:29:14.130429",
+        "cpu_usage": 24.1,
+        "memory_usage": 48.8,
+        "network_io": 5112360200,
+        "active_ue_count": 0,
+        "throughput_mbps": 31140.0,
+        "latency_ms": 9.787362500306317,
+        "packet_loss_percent": 0.12174438734516568
+    },
+    {
+        "timestamp": "2025-09-17T21:29:32.700035",
+        "cpu_usage": 0.0,
+        "memory_usage": 49.0,
+        "network_io": 5112429954,
+        "active_ue_count": 0,
+        "throughput_mbps": 31895.0,
+        "latency_ms": 14.26222868170757,
+        "packet_loss_percent": 0.35430755688741544
+    },
+    {
+        "timestamp": "2025-09-17T21:29:51.283837",
+        "cpu_usage": 0.0,
+        "memory_usage": 49.0,
+        "network_io": 5112493394,
+        "active_ue_count": 0,
+        "throughput_mbps": 33235.0,
+        "latency_ms": 16.927301281636346,
+        "packet_loss_percent": 1.3155053522476496
+    },
+    {
+        "timestamp": "2025-09-17T21:30:09.911471",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.1,
+        "network_io": 5112558412,
+        "active_ue_count": 0,
+        "throughput_mbps": 28050.0,
+        "latency_ms": 5.290169139284575,
+        "packet_loss_percent": 2.3298215390299095
+    },
+    {
+        "timestamp": "2025-09-17T21:30:28.549079",
+        "cpu_usage": 1.5,
+        "memory_usage": 49.2,
+        "network_io": 5112614545,
+        "active_ue_count": 0,
+        "throughput_mbps": 33417.0,
+        "latency_ms": 14.783399390139884,
+        "packet_loss_percent": 0.7604577241370192
+    },
+    {
+        "timestamp": "2025-09-17T21:30:47.086614",
+        "cpu_usage": 3.5,
+        "memory_usage": 49.1,
+        "network_io": 5112678199,
+        "active_ue_count": 0,
+        "throughput_mbps": 32890.0,
+        "latency_ms": 6.941128664207691,
+        "packet_loss_percent": 2.3020168009143083
+    },
+    {
+        "timestamp": "2025-09-17T21:31:05.618809",
+        "cpu_usage": 36.1,
+        "memory_usage": 50.0,
+        "network_io": 5112746426,
+        "active_ue_count": 0,
+        "throughput_mbps": 31931.0,
+        "latency_ms": 1.1044279952471179,
+        "packet_loss_percent": 1.7554991263843756
+    },
+    {
+        "timestamp": "2025-09-17T21:31:24.355065",
+        "cpu_usage": 2.0,
+        "memory_usage": 50.2,
+        "network_io": 5112815441,
+        "active_ue_count": 0,
+        "throughput_mbps": 22920.0,
+        "latency_ms": 9.950356455963147,
+        "packet_loss_percent": 2.9942679035564828
+    },
+    {
+        "timestamp": "2025-09-17T21:32:11.344194",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.4,
+        "network_io": 5113158055,
+        "active_ue_count": 0,
+        "throughput_mbps": 31795.0,
+        "latency_ms": 4.265350488215951,
+        "packet_loss_percent": 1.3696917168418836
+    },
+    {
+        "timestamp": "2025-09-17T21:32:58.323432",
+        "cpu_usage": 0.0,
+        "memory_usage": 49.1,
+        "network_io": 5113477036,
+        "active_ue_count": 0,
+        "throughput_mbps": 33360.0,
+        "latency_ms": 17.5512531132793,
+        "packet_loss_percent": 1.9082236197842672
+    },
+    {
+        "timestamp": "2025-09-17T21:33:45.390824",
+        "cpu_usage": 5.1,
+        "memory_usage": 49.4,
+        "network_io": 5113803923,
+        "active_ue_count": 0,
+        "throughput_mbps": 32388.0,
+        "latency_ms": 18.345772584988097,
+        "packet_loss_percent": 2.6952370347314965
+    },
+    {
+        "timestamp": "2025-09-17T21:34:32.624874",
+        "cpu_usage": 35.7,
+        "memory_usage": 48.9,
+        "network_io": 5114143304,
+        "active_ue_count": 0,
+        "throughput_mbps": 31380.0,
+        "latency_ms": 3.5060181395883703,
+        "packet_loss_percent": 3.8921618172394368
+    },
+    {
+        "timestamp": "2025-09-17T21:35:14.870229",
+        "cpu_usage": 31.5,
+        "memory_usage": 50.7,
+        "network_io": 5114462399,
+        "active_ue_count": 0,
+        "throughput_mbps": 172.8333434455185,
+        "latency_ms": 9.78722673204704,
+        "packet_loss_percent": 0.1881028941440438
+    },
+    {
+        "timestamp": "2025-09-17T21:36:02.346132",
+        "cpu_usage": 25.3,
+        "memory_usage": 48.9,
+        "network_io": 5192083953,
+        "active_ue_count": 0,
+        "throughput_mbps": 22408.0,
+        "latency_ms": 11.41659330245574,
+        "packet_loss_percent": 2.3408820079166737
+    },
+    {
+        "timestamp": "2025-09-17T21:36:44.359607",
+        "cpu_usage": 100.0,
+        "memory_usage": 74.9,
+        "network_io": 5312824663,
+        "active_ue_count": 0,
+        "throughput_mbps": 165.41400904833728,
+        "latency_ms": 18.14083213262961,
+        "packet_loss_percent": 0.41742900461559374
+    },
+    {
+        "timestamp": "2025-09-17T21:37:31.760877",
+        "cpu_usage": 61.8,
+        "memory_usage": 74.7,
+        "network_io": 5585475197,
+        "active_ue_count": 0,
+        "throughput_mbps": 31338.0,
+        "latency_ms": 3.0376992123594007,
+        "packet_loss_percent": 0.5908822739008218
+    },
+    {
+        "timestamp": "2025-09-17T21:38:19.011605",
+        "cpu_usage": 40.3,
+        "memory_usage": 49.8,
+        "network_io": 5585798910,
+        "active_ue_count": 0,
+        "throughput_mbps": 26550.0,
+        "latency_ms": 15.841731231396047,
+        "packet_loss_percent": 4.290036777529966
+    },
+    {
+        "timestamp": "2025-09-17T21:39:06.676346",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.4,
+        "network_io": 5607010005,
+        "active_ue_count": 0,
+        "throughput_mbps": 27399.0,
+        "latency_ms": 9.332606231954152,
+        "packet_loss_percent": 2.850840700489141
+    },
+    {
+        "timestamp": "2025-09-17T21:39:53.700847",
+        "cpu_usage": 0.5,
+        "memory_usage": 49.6,
+        "network_io": 5607342143,
+        "active_ue_count": 0,
+        "throughput_mbps": 29699.0,
+        "latency_ms": 18.47183979292254,
+        "packet_loss_percent": 1.6095038729417905
+    },
+    {
+        "timestamp": "2025-09-17T21:40:36.204023",
+        "cpu_usage": 1.0,
+        "memory_usage": 49.1,
+        "network_io": 5607667524,
+        "active_ue_count": 0,
+        "throughput_mbps": 148.46537353059156,
+        "latency_ms": 1.882520930333995,
+        "packet_loss_percent": 0.5676938687010769
+    },
+    {
+        "timestamp": "2025-09-17T21:41:20.449442",
+        "cpu_usage": 100.0,
+        "memory_usage": 91.9,
+        "network_io": 5834311591,
+        "active_ue_count": 0,
+        "throughput_mbps": 115.71784387211689,
+        "latency_ms": 4.132445278190982,
+        "packet_loss_percent": 2.2168770448776454
+    },
+    {
+        "timestamp": "2025-09-17T21:42:08.201137",
+        "cpu_usage": 51.0,
+        "memory_usage": 91.0,
+        "network_io": 6001196836,
+        "active_ue_count": 0,
+        "throughput_mbps": 24016.0,
+        "latency_ms": 11.461412311755048,
+        "packet_loss_percent": 1.6712833931131965
+    },
+    {
+        "timestamp": "2025-09-17T21:42:55.385751",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.4,
+        "network_io": 6001533525,
+        "active_ue_count": 0,
+        "throughput_mbps": 35129.0,
+        "latency_ms": 2.3519151741885764,
+        "packet_loss_percent": 3.9155845840734638
+    },
+    {
+        "timestamp": "2025-09-17T21:46:08.958624",
+        "cpu_usage": 3.1,
+        "memory_usage": 41.8,
+        "network_io": 6002803380,
+        "active_ue_count": 0,
+        "throughput_mbps": 34362.0,
+        "latency_ms": 16.28924094418892,
+        "packet_loss_percent": 0.9389602255206275
+    },
+    {
+        "timestamp": "2025-09-17T21:46:27.492627",
+        "cpu_usage": 0.0,
+        "memory_usage": 41.9,
+        "network_io": 6002871297,
+        "active_ue_count": 0,
+        "throughput_mbps": 33553.0,
+        "latency_ms": 5.155799100624705,
+        "packet_loss_percent": 4.653110370671504
+    },
+    {
+        "timestamp": "2025-09-17T21:46:46.067397",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.0,
+        "network_io": 6002946733,
+        "active_ue_count": 0,
+        "throughput_mbps": 27011.0,
+        "latency_ms": 3.9624471638913272,
+        "packet_loss_percent": 1.3839193199334825
+    },
+    {
+        "timestamp": "2025-09-17T21:47:04.880590",
+        "cpu_usage": 66.8,
+        "memory_usage": 45.8,
+        "network_io": 6003030827,
+        "active_ue_count": 0,
+        "throughput_mbps": 24775.0,
+        "latency_ms": 3.410658016873136,
+        "packet_loss_percent": 4.113404785056006
+    },
+    {
+        "timestamp": "2025-09-17T21:47:23.447636",
+        "cpu_usage": 56.5,
+        "memory_usage": 49.8,
+        "network_io": 6003150797,
+        "active_ue_count": 0,
+        "throughput_mbps": 26647.0,
+        "latency_ms": 17.859746619367236,
+        "packet_loss_percent": 4.131925183914557
+    },
+    {
+        "timestamp": "2025-09-17T21:47:42.110519",
+        "cpu_usage": 10.8,
+        "memory_usage": 51.8,
+        "network_io": 6003984951,
+        "active_ue_count": 0,
+        "throughput_mbps": 24211.0,
+        "latency_ms": 1.2487847346450485,
+        "packet_loss_percent": 4.150893457923987
+    },
+    {
+        "timestamp": "2025-09-17T21:48:00.701880",
+        "cpu_usage": 24.5,
+        "memory_usage": 52.1,
+        "network_io": 6004062042,
+        "active_ue_count": 0,
+        "throughput_mbps": 21914.0,
+        "latency_ms": 4.3238065835179835,
+        "packet_loss_percent": 1.099300177275064
+    },
+    {
+        "timestamp": "2025-09-17T21:48:19.448310",
+        "cpu_usage": 1.0,
+        "memory_usage": 51.9,
+        "network_io": 6004147432,
+        "active_ue_count": 0,
+        "throughput_mbps": 26194.0,
+        "latency_ms": 11.861586264578698,
+        "packet_loss_percent": 2.649908959651726
+    },
+    {
+        "timestamp": "2025-09-17T21:48:38.243890",
+        "cpu_usage": 0.5,
+        "memory_usage": 51.7,
+        "network_io": 6004241229,
+        "active_ue_count": 0,
+        "throughput_mbps": 23269.0,
+        "latency_ms": 19.293207356812893,
+        "packet_loss_percent": 4.182701025163896
+    },
+    {
+        "timestamp": "2025-09-17T21:48:57.130346",
+        "cpu_usage": 41.7,
+        "memory_usage": 51.5,
+        "network_io": 6004336044,
+        "active_ue_count": 0,
+        "throughput_mbps": 21907.0,
+        "latency_ms": 18.571057047199346,
+        "packet_loss_percent": 1.1558211076215756
+    },
+    {
+        "timestamp": "2025-09-17T21:49:15.744612",
+        "cpu_usage": 1.5,
+        "memory_usage": 51.8,
+        "network_io": 6004443044,
+        "active_ue_count": 0,
+        "throughput_mbps": 31984.0,
+        "latency_ms": 9.287933555127886,
+        "packet_loss_percent": 1.7108010556109488
+    },
+    {
+        "timestamp": "2025-09-17T21:49:34.302417",
+        "cpu_usage": 0.5,
+        "memory_usage": 51.6,
+        "network_io": 6004515690,
+        "active_ue_count": 0,
+        "throughput_mbps": 33913.0,
+        "latency_ms": 7.776804215501305,
+        "packet_loss_percent": 2.768783126594188
+    },
+    {
+        "timestamp": "2025-09-17T21:49:52.861951",
+        "cpu_usage": 4.0,
+        "memory_usage": 51.7,
+        "network_io": 6004735357,
+        "active_ue_count": 0,
+        "throughput_mbps": 33165.0,
+        "latency_ms": 15.38622695586885,
+        "packet_loss_percent": 0.1178668433252783
+    },
+    {
+        "timestamp": "2025-09-17T21:50:11.879932",
+        "cpu_usage": 10.1,
+        "memory_usage": 52.3,
+        "network_io": 6004802809,
+        "active_ue_count": 0,
+        "throughput_mbps": 28642.0,
+        "latency_ms": 6.4171209493394255,
+        "packet_loss_percent": 3.3599401069697143
+    },
+    {
+        "timestamp": "2025-09-17T21:50:30.491606",
+        "cpu_usage": 1.5,
+        "memory_usage": 52.5,
+        "network_io": 6004858394,
+        "active_ue_count": 0,
+        "throughput_mbps": 31001.0,
+        "latency_ms": 18.637696375459868,
+        "packet_loss_percent": 4.805024653822592
+    },
+    {
+        "timestamp": "2025-09-17T21:50:49.187302",
+        "cpu_usage": 1.0,
+        "memory_usage": 52.4,
+        "network_io": 6004921174,
+        "active_ue_count": 0,
+        "throughput_mbps": 34529.0,
+        "latency_ms": 8.155867357370795,
+        "packet_loss_percent": 2.8983017010384904
+    },
+    {
+        "timestamp": "2025-09-17T21:51:36.157060",
+        "cpu_usage": 4.7,
+        "memory_usage": 52.0,
+        "network_io": 6005266282,
+        "active_ue_count": 0,
+        "throughput_mbps": 30096.0,
+        "latency_ms": 14.634391554321512,
+        "packet_loss_percent": 3.0776127648744964
+    },
+    {
+        "timestamp": "2025-09-17T21:52:18.568155",
+        "cpu_usage": 100.0,
+        "memory_usage": 88.0,
+        "network_io": 6103099010,
+        "active_ue_count": 0,
+        "throughput_mbps": 74.81801454391518,
+        "latency_ms": 7.029744408345639,
+        "packet_loss_percent": 3.942129715668872
+    },
+    {
+        "timestamp": "2025-09-17T21:53:06.350119",
+        "cpu_usage": 34.0,
+        "memory_usage": 50.8,
+        "network_io": 6326612547,
+        "active_ue_count": 0,
+        "throughput_mbps": 28539.0,
+        "latency_ms": 16.073924971282302,
+        "packet_loss_percent": 3.3194105345375373
+    },
+    {
+        "timestamp": "2025-09-17T21:53:48.966287",
+        "cpu_usage": 100.0,
+        "memory_usage": 85.4,
+        "network_io": 6326946164,
+        "active_ue_count": 0,
+        "throughput_mbps": 182.5964858203539,
+        "latency_ms": 11.71087135673396,
+        "packet_loss_percent": 3.6277097479299396
+    },
+    {
+        "timestamp": "2025-09-17T21:54:36.943529",
+        "cpu_usage": 44.0,
+        "memory_usage": 45.7,
+        "network_io": 6565104464,
+        "active_ue_count": 0,
+        "throughput_mbps": 28667.0,
+        "latency_ms": 11.132459023001738,
+        "packet_loss_percent": 4.795344578895847
+    },
+    {
+        "timestamp": "2025-09-17T21:55:25.784685",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.0,
+        "network_io": 6565437418,
+        "active_ue_count": 0,
+        "throughput_mbps": 31877.0,
+        "latency_ms": 6.994442082377773,
+        "packet_loss_percent": 4.443403546553515
+    },
+    {
+        "timestamp": "2025-09-17T21:56:12.899604",
+        "cpu_usage": 5.5,
+        "memory_usage": 47.2,
+        "network_io": 6565766059,
+        "active_ue_count": 0,
+        "throughput_mbps": 34987.0,
+        "latency_ms": 9.150851447315272,
+        "packet_loss_percent": 4.110775195928992
+    },
+    {
+        "timestamp": "2025-09-17T21:56:55.308831",
+        "cpu_usage": 100.0,
+        "memory_usage": 91.5,
+        "network_io": 6648471349,
+        "active_ue_count": 0,
+        "throughput_mbps": 166.89894111601535,
+        "latency_ms": 9.494907207447609,
+        "packet_loss_percent": 3.2990629205670494
+    },
+    {
+        "timestamp": "2025-09-17T21:57:43.071170",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.2,
+        "network_io": 6806055096,
+        "active_ue_count": 0,
+        "throughput_mbps": 33968.0,
+        "latency_ms": 2.545131888545018,
+        "packet_loss_percent": 2.372747276938825
+    },
+    {
+        "timestamp": "2025-09-17T21:58:25.479920",
+        "cpu_usage": 100.0,
+        "memory_usage": 88.8,
+        "network_io": 6881454762,
+        "active_ue_count": 0,
+        "throughput_mbps": 81.3609894225261,
+        "latency_ms": 11.419752175672429,
+        "packet_loss_percent": 1.8762193548484611
+    },
+    {
+        "timestamp": "2025-09-17T21:59:13.320559",
+        "cpu_usage": 97.4,
+        "memory_usage": 88.1,
+        "network_io": 7162502384,
+        "active_ue_count": 0,
+        "throughput_mbps": 25755.0,
+        "latency_ms": 2.80337439887737,
+        "packet_loss_percent": 0.3051426202985297
+    },
+    {
+        "timestamp": "2025-09-17T22:00:01.140042",
+        "cpu_usage": 51.3,
+        "memory_usage": 88.4,
+        "network_io": 7199874804,
+        "active_ue_count": 0,
+        "throughput_mbps": 20631.0,
+        "latency_ms": 9.936609761289823,
+        "packet_loss_percent": 2.6210013888912504
+    },
+    {
+        "timestamp": "2025-09-17T22:00:48.312018",
+        "cpu_usage": 51.0,
+        "memory_usage": 89.0,
+        "network_io": 7200200663,
+        "active_ue_count": 0,
+        "throughput_mbps": 28926.0,
+        "latency_ms": 3.3505303837398817,
+        "packet_loss_percent": 1.2478260305788296
+    },
+    {
+        "timestamp": "2025-09-17T22:01:35.516817",
+        "cpu_usage": 50.8,
+        "memory_usage": 88.5,
+        "network_io": 7200539382,
+        "active_ue_count": 0,
+        "throughput_mbps": 31854.0,
+        "latency_ms": 4.414211161099745,
+        "packet_loss_percent": 4.670783668461314
+    },
+    {
+        "timestamp": "2025-09-17T22:02:22.604638",
+        "cpu_usage": 51.5,
+        "memory_usage": 88.6,
+        "network_io": 7200874957,
+        "active_ue_count": 0,
+        "throughput_mbps": 25540.0,
+        "latency_ms": 3.037829726921408,
+        "packet_loss_percent": 3.9507688352698027
+    },
+    {
+        "timestamp": "2025-09-17T22:03:09.964858",
+        "cpu_usage": 49.2,
+        "memory_usage": 88.8,
+        "network_io": 7201196393,
+        "active_ue_count": 0,
+        "throughput_mbps": 21810.0,
+        "latency_ms": 1.516517555762491,
+        "packet_loss_percent": 3.803010381028444
+    },
+    {
+        "timestamp": "2025-09-17T22:03:53.110706",
+        "cpu_usage": 50.5,
+        "memory_usage": 93.9,
+        "network_io": 7201554279,
+        "active_ue_count": 0,
+        "throughput_mbps": 55.61161372959946,
+        "latency_ms": 3.48733108105199,
+        "packet_loss_percent": 0.1458163090308212
+    },
+    {
+        "timestamp": "2025-09-17T22:04:36.431360",
+        "cpu_usage": 99.5,
+        "memory_usage": 92.3,
+        "network_io": 7634530544,
+        "active_ue_count": 0,
+        "throughput_mbps": 101.79610755431595,
+        "latency_ms": 5.8454311297488575,
+        "packet_loss_percent": 0.6462919244746546
+    },
+    {
+        "timestamp": "2025-09-17T22:05:24.061585",
+        "cpu_usage": 1.5,
+        "memory_usage": 40.3,
+        "network_io": 7987939771,
+        "active_ue_count": 0,
+        "throughput_mbps": 30816.0,
+        "latency_ms": 14.638707376834168,
+        "packet_loss_percent": 0.2893937497267407
+    },
+    {
+        "timestamp": "2025-09-17T22:06:06.581615",
+        "cpu_usage": 83.6,
+        "memory_usage": 90.3,
+        "network_io": 7993357387,
+        "active_ue_count": 0,
+        "throughput_mbps": 126.83587415979218,
+        "latency_ms": 12.652397649792105,
+        "packet_loss_percent": 0.4369029528464008
+    },
+    {
+        "timestamp": "2025-09-17T22:06:54.954527",
+        "cpu_usage": 1.0,
+        "memory_usage": 41.1,
+        "network_io": 8256206780,
+        "active_ue_count": 0,
+        "throughput_mbps": 33890.0,
+        "latency_ms": 8.068943398809559,
+        "packet_loss_percent": 2.389221715737987
+    },
+    {
+        "timestamp": "2025-09-17T22:07:41.959639",
+        "cpu_usage": 0.0,
+        "memory_usage": 41.0,
+        "network_io": 8256532234,
+        "active_ue_count": 0,
+        "throughput_mbps": 33711.0,
+        "latency_ms": 19.90627252049218,
+        "packet_loss_percent": 1.8715665274780897
+    },
+    {
+        "timestamp": "2025-09-17T22:08:29.132869",
+        "cpu_usage": 1.5,
+        "memory_usage": 41.4,
+        "network_io": 8256856141,
+        "active_ue_count": 0,
+        "throughput_mbps": 27540.0,
+        "latency_ms": 6.145835043808921,
+        "packet_loss_percent": 2.6757939927506245
+    },
+    {
+        "timestamp": "2025-09-17T22:09:16.342480",
+        "cpu_usage": 2.0,
+        "memory_usage": 41.2,
+        "network_io": 8257184382,
+        "active_ue_count": 0,
+        "throughput_mbps": 28259.0,
+        "latency_ms": 10.788875877606037,
+        "packet_loss_percent": 1.6059237692167443
+    },
+    {
+        "timestamp": "2025-09-17T22:10:03.378072",
+        "cpu_usage": 4.1,
+        "memory_usage": 41.5,
+        "network_io": 8257514589,
+        "active_ue_count": 0,
+        "throughput_mbps": 32309.0,
+        "latency_ms": 7.059399038081486,
+        "packet_loss_percent": 3.0756101476596767
+    },
+    {
+        "timestamp": "2025-09-21T10:14:41.775889",
+        "cpu_usage": 2.5,
+        "memory_usage": 45.9,
+        "network_io": 2241307,
+        "active_ue_count": 0,
+        "throughput_mbps": 33711.0,
+        "latency_ms": 13.446383325715749,
+        "packet_loss_percent": 1.2743332939383638
+    },
+    {
+        "timestamp": "2025-09-21T10:15:00.330128",
+        "cpu_usage": 0.0,
+        "memory_usage": 45.8,
+        "network_io": 2307442,
+        "active_ue_count": 0,
+        "throughput_mbps": 36625.0,
+        "latency_ms": 13.909957312341085,
+        "packet_loss_percent": 3.827183920254047
+    },
+    {
+        "timestamp": "2025-09-21T10:15:18.870835",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.8,
+        "network_io": 2375249,
+        "active_ue_count": 0,
+        "throughput_mbps": 38213.0,
+        "latency_ms": 18.570460502843606,
+        "packet_loss_percent": 2.603806243172604
+    },
+    {
+        "timestamp": "2025-09-21T10:15:37.521216",
+        "cpu_usage": 0.0,
+        "memory_usage": 45.8,
+        "network_io": 2435169,
+        "active_ue_count": 0,
+        "throughput_mbps": 37248.0,
+        "latency_ms": 5.919551510213442,
+        "packet_loss_percent": 2.6155464042718677
+    },
+    {
+        "timestamp": "2025-09-21T10:15:56.068519",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.8,
+        "network_io": 2495703,
+        "active_ue_count": 0,
+        "throughput_mbps": 35317.0,
+        "latency_ms": 6.974595414489622,
+        "packet_loss_percent": 2.8675330265750363
+    },
+    {
+        "timestamp": "2025-09-21T10:16:14.671176",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.8,
+        "network_io": 2566890,
+        "active_ue_count": 0,
+        "throughput_mbps": 32642.0,
+        "latency_ms": 17.82793416153257,
+        "packet_loss_percent": 4.00453780206878
+    },
+    {
+        "timestamp": "2025-09-21T10:16:33.869631",
+        "cpu_usage": 3.2,
+        "memory_usage": 45.8,
+        "network_io": 2635614,
+        "active_ue_count": 0,
+        "throughput_mbps": 21757.0,
+        "latency_ms": 12.690283526642121,
+        "packet_loss_percent": 0.30407914444819995
+    },
+    {
+        "timestamp": "2025-09-21T10:16:52.490258",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.8,
+        "network_io": 2704785,
+        "active_ue_count": 0,
+        "throughput_mbps": 19930.0,
+        "latency_ms": 9.964991992075545,
+        "packet_loss_percent": 4.643864407304863
+    },
+    {
+        "timestamp": "2025-09-21T10:17:11.098513",
+        "cpu_usage": 0.0,
+        "memory_usage": 45.8,
+        "network_io": 2767160,
+        "active_ue_count": 0,
+        "throughput_mbps": 20045.0,
+        "latency_ms": 2.6836090135136095,
+        "packet_loss_percent": 0.43302088117677107
+    },
+    {
+        "timestamp": "2025-09-21T10:17:30.097121",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.8,
+        "network_io": 2834866,
+        "active_ue_count": 0,
+        "throughput_mbps": 10133.0,
+        "latency_ms": 9.968936923274509,
+        "packet_loss_percent": 4.656027301566352
+    },
+    {
+        "timestamp": "2025-09-21T10:17:48.804636",
+        "cpu_usage": 2.6,
+        "memory_usage": 45.8,
+        "network_io": 2903645,
+        "active_ue_count": 0,
+        "throughput_mbps": 19577.0,
+        "latency_ms": 14.713758635093626,
+        "packet_loss_percent": 2.0347509495340868
+    },
+    {
+        "timestamp": "2025-09-21T10:18:07.468225",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.0,
+        "network_io": 2963884,
+        "active_ue_count": 0,
+        "throughput_mbps": 18704.0,
+        "latency_ms": 14.586430092225557,
+        "packet_loss_percent": 3.92010403779914
+    },
+    {
+        "timestamp": "2025-09-21T10:18:26.409609",
+        "cpu_usage": 2.5,
+        "memory_usage": 46.0,
+        "network_io": 3025371,
+        "active_ue_count": 0,
+        "throughput_mbps": 12448.0,
+        "latency_ms": 1.3107089629352209,
+        "packet_loss_percent": 3.691329785433976
+    },
+    {
+        "timestamp": "2025-09-21T10:18:45.273594",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.0,
+        "network_io": 3095554,
+        "active_ue_count": 0,
+        "throughput_mbps": 13818.0,
+        "latency_ms": 3.777184677716619,
+        "packet_loss_percent": 4.578659573197259
+    },
+    {
+        "timestamp": "2025-09-21T10:19:04.100009",
+        "cpu_usage": 7.1,
+        "memory_usage": 46.0,
+        "network_io": 3165501,
+        "active_ue_count": 0,
+        "throughput_mbps": 23126.0,
+        "latency_ms": 15.662576913872462,
+        "packet_loss_percent": 2.148715168313357
+    },
+    {
+        "timestamp": "2025-09-21T10:19:23.141639",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.1,
+        "network_io": 3232278,
+        "active_ue_count": 0,
+        "throughput_mbps": 23706.0,
+        "latency_ms": 16.925189557007002,
+        "packet_loss_percent": 4.86332075891692
+    },
+    {
+        "timestamp": "2025-09-21T10:20:10.451888",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.8,
+        "network_io": 3563176,
+        "active_ue_count": 0,
+        "throughput_mbps": 24549.0,
+        "latency_ms": 5.2589778715750795,
+        "packet_loss_percent": 4.214427985518697
+    },
+    {
+        "timestamp": "2025-09-21T10:23:06.768951",
+        "cpu_usage": 3.0,
+        "memory_usage": 45.7,
+        "network_io": 4281910,
+        "active_ue_count": 0,
+        "throughput_mbps": 41385.0,
+        "latency_ms": 18.25873519094547,
+        "packet_loss_percent": 1.275810791230219
+    },
+    {
+        "timestamp": "2025-09-21T10:23:25.338625",
+        "cpu_usage": 5.6,
+        "memory_usage": 45.8,
+        "network_io": 4338915,
+        "active_ue_count": 0,
+        "throughput_mbps": 41158.0,
+        "latency_ms": 4.960460276825835,
+        "packet_loss_percent": 0.723915138531529
+    },
+    {
+        "timestamp": "2025-09-21T10:23:43.911331",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.6,
+        "network_io": 4405594,
+        "active_ue_count": 0,
+        "throughput_mbps": 36401.0,
+        "latency_ms": 11.86630824784155,
+        "packet_loss_percent": 0.5754643693667111
+    },
+    {
+        "timestamp": "2025-09-21T10:24:02.512392",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.8,
+        "network_io": 4469879,
+        "active_ue_count": 0,
+        "throughput_mbps": 36601.0,
+        "latency_ms": 12.844581309429724,
+        "packet_loss_percent": 1.0349775878568384
+    },
+    {
+        "timestamp": "2025-09-21T10:24:21.135328",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.0,
+        "network_io": 4534274,
+        "active_ue_count": 0,
+        "throughput_mbps": 24258.0,
+        "latency_ms": 8.86412693419537,
+        "packet_loss_percent": 4.326911445766826
+    },
+    {
+        "timestamp": "2025-09-21T10:24:39.692568",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.9,
+        "network_io": 4600974,
+        "active_ue_count": 0,
+        "throughput_mbps": 30741.0,
+        "latency_ms": 10.778406061880565,
+        "packet_loss_percent": 1.9847415658886298
+    },
+    {
+        "timestamp": "2025-09-21T10:24:58.278316",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.9,
+        "network_io": 4665963,
+        "active_ue_count": 0,
+        "throughput_mbps": 33597.0,
+        "latency_ms": 8.083987494269044,
+        "packet_loss_percent": 2.2553297770039777
+    },
+    {
+        "timestamp": "2025-09-21T10:25:16.853507",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.8,
+        "network_io": 4733537,
+        "active_ue_count": 0,
+        "throughput_mbps": 36013.0,
+        "latency_ms": 17.755169110103104,
+        "packet_loss_percent": 2.094339040224336
+    },
+    {
+        "timestamp": "2025-09-21T10:25:35.390027",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.0,
+        "network_io": 4790252,
+        "active_ue_count": 0,
+        "throughput_mbps": 37530.0,
+        "latency_ms": 12.014045194797884,
+        "packet_loss_percent": 4.721271242420369
+    },
+    {
+        "timestamp": "2025-09-21T10:25:53.987372",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.0,
+        "network_io": 4857153,
+        "active_ue_count": 0,
+        "throughput_mbps": 22290.0,
+        "latency_ms": 7.817623630568535,
+        "packet_loss_percent": 2.4841070727381735
+    },
+    {
+        "timestamp": "2025-09-21T10:26:12.496199",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.0,
+        "network_io": 4920476,
+        "active_ue_count": 0,
+        "throughput_mbps": 31723.0,
+        "latency_ms": 6.864387868071345,
+        "packet_loss_percent": 3.4340787973196645
+    },
+    {
+        "timestamp": "2025-09-21T10:26:31.084755",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.0,
+        "network_io": 4983633,
+        "active_ue_count": 0,
+        "throughput_mbps": 32281.0,
+        "latency_ms": 8.113249766141038,
+        "packet_loss_percent": 3.468707464236318
+    },
+    {
+        "timestamp": "2025-09-21T10:26:49.667246",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.0,
+        "network_io": 5053766,
+        "active_ue_count": 0,
+        "throughput_mbps": 26528.0,
+        "latency_ms": 13.250873393095887,
+        "packet_loss_percent": 0.3451127919161917
+    },
+    {
+        "timestamp": "2025-09-21T10:27:08.247718",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.9,
+        "network_io": 5116554,
+        "active_ue_count": 0,
+        "throughput_mbps": 22735.0,
+        "latency_ms": 11.630312677643252,
+        "packet_loss_percent": 4.314364717454512
+    },
+    {
+        "timestamp": "2025-09-21T10:27:26.908593",
+        "cpu_usage": 2.5,
+        "memory_usage": 45.9,
+        "network_io": 5181396,
+        "active_ue_count": 0,
+        "throughput_mbps": 21231.0,
+        "latency_ms": 17.824361092078057,
+        "packet_loss_percent": 2.1254621371756244
+    },
+    {
+        "timestamp": "2025-09-21T10:27:46.014889",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.0,
+        "network_io": 5240214,
+        "active_ue_count": 0,
+        "throughput_mbps": 20315.0,
+        "latency_ms": 9.069500018951313,
+        "packet_loss_percent": 1.6274886691850476
+    },
+    {
+        "timestamp": "2025-09-21T10:28:33.751663",
+        "cpu_usage": 2.0,
+        "memory_usage": 46.1,
+        "network_io": 5574238,
+        "active_ue_count": 0,
+        "throughput_mbps": 18758.0,
+        "latency_ms": 1.0025502647169313,
+        "packet_loss_percent": 4.771456984170693
+    },
+    {
+        "timestamp": "2025-09-21T10:29:21.643967",
+        "cpu_usage": 44.3,
+        "memory_usage": 46.7,
+        "network_io": 5894263,
+        "active_ue_count": 0,
+        "throughput_mbps": 16834.0,
+        "latency_ms": 12.597940767493151,
+        "packet_loss_percent": 3.3558838529716155
+    },
+    {
+        "timestamp": "2025-09-21T10:30:09.321388",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.2,
+        "network_io": 6230762,
+        "active_ue_count": 0,
+        "throughput_mbps": 21818.0,
+        "latency_ms": 11.612682619529975,
+        "packet_loss_percent": 1.8434370336308796
+    },
+    {
+        "timestamp": "2025-09-21T10:30:57.017190",
+        "cpu_usage": 100.0,
+        "memory_usage": 51.9,
+        "network_io": 6549454,
+        "active_ue_count": 0,
+        "throughput_mbps": 17468.0,
+        "latency_ms": 14.959088890965672,
+        "packet_loss_percent": 2.04222073102359
+    },
+    {
+        "timestamp": "2025-09-21T10:31:41.330181",
+        "cpu_usage": 100.0,
+        "memory_usage": 86.2,
+        "network_io": 73738129,
+        "active_ue_count": 0,
+        "throughput_mbps": 62.29307947140379,
+        "latency_ms": 10.537792972170159,
+        "packet_loss_percent": 3.7545794573495943
+    },
+    {
+        "timestamp": "2025-09-21T10:32:31.332701",
+        "cpu_usage": 2.5,
+        "memory_usage": 43.9,
+        "network_io": 255395387,
+        "active_ue_count": 0,
+        "throughput_mbps": 18020.0,
+        "latency_ms": 7.6942442771224515,
+        "packet_loss_percent": 0.5433639165150156
+    },
+    {
+        "timestamp": "2025-09-21T10:33:18.892172",
+        "cpu_usage": 6.1,
+        "memory_usage": 42.7,
+        "network_io": 255729896,
+        "active_ue_count": 0,
+        "throughput_mbps": 21418.0,
+        "latency_ms": 9.564636991104152,
+        "packet_loss_percent": 0.3209236427692008
+    },
+    {
+        "timestamp": "2025-09-21T10:34:06.294512",
+        "cpu_usage": 1.0,
+        "memory_usage": 43.1,
+        "network_io": 256050515,
+        "active_ue_count": 0,
+        "throughput_mbps": 17676.0,
+        "latency_ms": 4.041156229824498,
+        "packet_loss_percent": 2.9282491512877766
+    },
+    {
+        "timestamp": "2025-09-21T10:34:53.989118",
+        "cpu_usage": 0.5,
+        "memory_usage": 43.2,
+        "network_io": 256382196,
+        "active_ue_count": 0,
+        "throughput_mbps": 17200.0,
+        "latency_ms": 15.46247590893834,
+        "packet_loss_percent": 0.4667734795403722
+    },
+    {
+        "timestamp": "2025-09-21T10:35:41.591523",
+        "cpu_usage": 1.0,
+        "memory_usage": 43.0,
+        "network_io": 256706529,
+        "active_ue_count": 0,
+        "throughput_mbps": 17525.0,
+        "latency_ms": 15.885859627647493,
+        "packet_loss_percent": 1.319669724686755
+    },
+    {
+        "timestamp": "2025-09-21T10:36:29.194963",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.5,
+        "network_io": 257030041,
+        "active_ue_count": 0,
+        "throughput_mbps": 18714.0,
+        "latency_ms": 1.4052529555759135,
+        "packet_loss_percent": 2.752887051937167
+    },
+    {
+        "timestamp": "2025-09-21T10:37:17.134377",
+        "cpu_usage": 98.5,
+        "memory_usage": 90.9,
+        "network_io": 257363408,
+        "active_ue_count": 0,
+        "throughput_mbps": 23082.0,
+        "latency_ms": 6.211063780330573,
+        "packet_loss_percent": 4.68769939581384
+    },
+    {
+        "timestamp": "2025-09-21T10:38:05.204133",
+        "cpu_usage": 49.4,
+        "memory_usage": 93.3,
+        "network_io": 257696329,
+        "active_ue_count": 0,
+        "throughput_mbps": 11702.0,
+        "latency_ms": 15.973899439131962,
+        "packet_loss_percent": 1.7253517608787283
+    },
+    {
+        "timestamp": "2025-09-21T10:38:53.615172",
+        "cpu_usage": 50.5,
+        "memory_usage": 92.7,
+        "network_io": 258023180,
+        "active_ue_count": 0,
+        "throughput_mbps": 16428.0,
+        "latency_ms": 9.109072339227346,
+        "packet_loss_percent": 3.5318728152664636
+    },
+    {
+        "timestamp": "2025-09-21T10:39:41.757249",
+        "cpu_usage": 51.0,
+        "memory_usage": 92.9,
+        "network_io": 258344427,
+        "active_ue_count": 0,
+        "throughput_mbps": 11962.0,
+        "latency_ms": 15.298028609463259,
+        "packet_loss_percent": 2.0980984646115846
+    },
+    {
+        "timestamp": "2025-09-21T10:40:30.405240",
+        "cpu_usage": 45.7,
+        "memory_usage": 92.8,
+        "network_io": 258674823,
+        "active_ue_count": 0,
+        "throughput_mbps": 10214.0,
+        "latency_ms": 19.494681157330437,
+        "packet_loss_percent": 0.24650200824121282
+    },
+    {
+        "timestamp": "2025-09-21T10:41:48.551334",
+        "cpu_usage": 9.6,
+        "memory_usage": 40.7,
+        "network_io": 259098210,
+        "active_ue_count": 0,
+        "throughput_mbps": 15838.0,
+        "latency_ms": 18.087271882552542,
+        "packet_loss_percent": 0.1528912998988874
+    },
+    {
+        "timestamp": "2025-09-21T10:42:07.865712",
+        "cpu_usage": 16.1,
+        "memory_usage": 40.4,
+        "network_io": 259158970,
+        "active_ue_count": 0,
+        "throughput_mbps": 11837.0,
+        "latency_ms": 17.851142221626567,
+        "packet_loss_percent": 2.6953116758504185
+    },
+    {
+        "timestamp": "2025-09-21T10:42:26.741170",
+        "cpu_usage": 34.7,
+        "memory_usage": 91.4,
+        "network_io": 259231450,
+        "active_ue_count": 0,
+        "throughput_mbps": 12593.0,
+        "latency_ms": 9.159919130506399,
+        "packet_loss_percent": 1.7278328007392645
+    },
+    {
+        "timestamp": "2025-09-21T10:42:45.661187",
+        "cpu_usage": 51.3,
+        "memory_usage": 91.5,
+        "network_io": 259297099,
+        "active_ue_count": 0,
+        "throughput_mbps": 14079.0,
+        "latency_ms": 19.808575226067042,
+        "packet_loss_percent": 0.5516137234967999
+    },
+    {
+        "timestamp": "2025-09-21T10:43:04.269934",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.0,
+        "network_io": 259366828,
+        "active_ue_count": 0,
+        "throughput_mbps": 19615.0,
+        "latency_ms": 7.46661155715209,
+        "packet_loss_percent": 0.44354293227356345
+    },
+    {
+        "timestamp": "2025-09-21T10:43:23.176045",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.0,
+        "network_io": 259426221,
+        "active_ue_count": 0,
+        "throughput_mbps": 16432.0,
+        "latency_ms": 8.549026728269212,
+        "packet_loss_percent": 0.674995584384015
+    },
+    {
+        "timestamp": "2025-09-21T10:43:41.890551",
+        "cpu_usage": 2.5,
+        "memory_usage": 40.0,
+        "network_io": 259492678,
+        "active_ue_count": 0,
+        "throughput_mbps": 15628.0,
+        "latency_ms": 7.52725928600458,
+        "packet_loss_percent": 4.22885951332124
+    },
+    {
+        "timestamp": "2025-09-21T10:44:00.918383",
+        "cpu_usage": 2.1,
+        "memory_usage": 40.1,
+        "network_io": 259559159,
+        "active_ue_count": 0,
+        "throughput_mbps": 9207.0,
+        "latency_ms": 7.378755134333023,
+        "packet_loss_percent": 0.5789033117483328
+    },
+    {
+        "timestamp": "2025-09-21T10:44:19.936803",
+        "cpu_usage": 3.0,
+        "memory_usage": 40.9,
+        "network_io": 259621074,
+        "active_ue_count": 0,
+        "throughput_mbps": 14519.0,
+        "latency_ms": 2.097443834213924,
+        "packet_loss_percent": 1.9101702472766031
+    },
+    {
+        "timestamp": "2025-09-21T10:44:39.046402",
+        "cpu_usage": 1.6,
+        "memory_usage": 40.7,
+        "network_io": 259688328,
+        "active_ue_count": 0,
+        "throughput_mbps": 11271.0,
+        "latency_ms": 17.019259790178094,
+        "packet_loss_percent": 3.588798059823687
+    },
+    {
+        "timestamp": "2025-09-21T10:44:57.945707",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.5,
+        "network_io": 259750200,
+        "active_ue_count": 0,
+        "throughput_mbps": 13192.0,
+        "latency_ms": 4.719313410838371,
+        "packet_loss_percent": 3.364057034435612
+    },
+    {
+        "timestamp": "2025-09-21T10:45:16.888043",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.5,
+        "network_io": 259817002,
+        "active_ue_count": 0,
+        "throughput_mbps": 13620.0,
+        "latency_ms": 11.237110161545315,
+        "packet_loss_percent": 3.145525266997933
+    },
+    {
+        "timestamp": "2025-09-21T10:45:35.944771",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.5,
+        "network_io": 259882528,
+        "active_ue_count": 0,
+        "throughput_mbps": 15534.0,
+        "latency_ms": 13.720703449433714,
+        "packet_loss_percent": 0.8589571904244181
+    },
+    {
+        "timestamp": "2025-09-21T10:45:54.713751",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.6,
+        "network_io": 259949244,
+        "active_ue_count": 0,
+        "throughput_mbps": 19507.0,
+        "latency_ms": 13.138035538833654,
+        "packet_loss_percent": 0.6292083269674287
+    },
+    {
+        "timestamp": "2025-09-21T10:46:13.695955",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.6,
+        "network_io": 260014186,
+        "active_ue_count": 0,
+        "throughput_mbps": 16757.0,
+        "latency_ms": 6.150886032881692,
+        "packet_loss_percent": 2.526014763543332
+    },
+    {
+        "timestamp": "2025-09-21T10:46:33.045258",
+        "cpu_usage": 1.5,
+        "memory_usage": 40.7,
+        "network_io": 260079013,
+        "active_ue_count": 0,
+        "throughput_mbps": 17236.0,
+        "latency_ms": 5.422091073260407,
+        "packet_loss_percent": 1.967948260160088
+    },
+    {
+        "timestamp": "2025-09-21T10:47:21.388057",
+        "cpu_usage": 98.2,
+        "memory_usage": 54.0,
+        "network_io": 272327181,
+        "active_ue_count": 0,
+        "throughput_mbps": 10342.0,
+        "latency_ms": 9.474452327756243,
+        "packet_loss_percent": 4.068080847515611
+    },
+    {
+        "timestamp": "2025-09-21T10:48:11.049214",
+        "cpu_usage": 47.8,
+        "memory_usage": 53.5,
+        "network_io": 411428251,
+        "active_ue_count": 0,
+        "throughput_mbps": 10551.0,
+        "latency_ms": 6.387271002882962,
+        "packet_loss_percent": 4.6795267545867105
+    },
+    {
+        "timestamp": "2025-09-21T10:48:59.603214",
+        "cpu_usage": 48.6,
+        "memory_usage": 53.2,
+        "network_io": 411771264,
+        "active_ue_count": 0,
+        "throughput_mbps": 13010.0,
+        "latency_ms": 10.151219938249314,
+        "packet_loss_percent": 1.0582198131864278
+    },
+    {
+        "timestamp": "2025-09-21T10:49:48.082463",
+        "cpu_usage": 47.8,
+        "memory_usage": 53.4,
+        "network_io": 412109766,
+        "active_ue_count": 0,
+        "throughput_mbps": 13916.0,
+        "latency_ms": 16.90204640961896,
+        "packet_loss_percent": 3.9852163408172525
+    },
+    {
+        "timestamp": "2025-09-21T10:50:36.402394",
+        "cpu_usage": 8.6,
+        "memory_usage": 39.9,
+        "network_io": 412458811,
+        "active_ue_count": 0,
+        "throughput_mbps": 13812.0,
+        "latency_ms": 4.373564597080368,
+        "packet_loss_percent": 1.7655987593828648
+    },
+    {
+        "timestamp": "2025-09-21T10:51:25.406652",
+        "cpu_usage": 100.0,
+        "memory_usage": 53.8,
+        "network_io": 473256243,
+        "active_ue_count": 0,
+        "throughput_mbps": 8313.0,
+        "latency_ms": 14.522988090522583,
+        "packet_loss_percent": 0.30030619127817515
+    },
+    {
+        "timestamp": "2025-09-21T10:52:15.090122",
+        "cpu_usage": 45.9,
+        "memory_usage": 53.9,
+        "network_io": 563713089,
+        "active_ue_count": 0,
+        "throughput_mbps": 7498.0,
+        "latency_ms": 14.779341779723525,
+        "packet_loss_percent": 3.2534280172113488
+    },
+    {
+        "timestamp": "2025-09-21T10:53:03.282691",
+        "cpu_usage": 50.5,
+        "memory_usage": 53.8,
+        "network_io": 564045199,
+        "active_ue_count": 0,
+        "throughput_mbps": 16434.0,
+        "latency_ms": 1.617918423416308,
+        "packet_loss_percent": 0.42142397728237024
+    },
+    {
+        "timestamp": "2025-09-21T10:53:51.310897",
+        "cpu_usage": 1.5,
+        "memory_usage": 40.9,
+        "network_io": 564391918,
+        "active_ue_count": 0,
+        "throughput_mbps": 17432.0,
+        "latency_ms": 1.3595942400473808,
+        "packet_loss_percent": 1.292907129343583
+    },
+    {
+        "timestamp": "2025-09-21T10:54:38.881357",
+        "cpu_usage": 2.0,
+        "memory_usage": 39.9,
+        "network_io": 564714521,
+        "active_ue_count": 0,
+        "throughput_mbps": 20159.0,
+        "latency_ms": 4.799435772021567,
+        "packet_loss_percent": 0.6526694151535067
+    },
+    {
+        "timestamp": "2025-09-21T10:55:26.087675",
+        "cpu_usage": 1.0,
+        "memory_usage": 39.9,
+        "network_io": 565038375,
+        "active_ue_count": 0,
+        "throughput_mbps": 25612.0,
+        "latency_ms": 10.696988509585648,
+        "packet_loss_percent": 1.6340850604498813
+    },
+    {
+        "timestamp": "2025-09-21T10:56:13.197328",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.3,
+        "network_io": 565357594,
+        "active_ue_count": 0,
+        "throughput_mbps": 23549.0,
+        "latency_ms": 2.924812555309633,
+        "packet_loss_percent": 1.1319597450235508
+    },
+    {
+        "timestamp": "2025-09-21T10:57:00.554864",
+        "cpu_usage": 12.2,
+        "memory_usage": 40.7,
+        "network_io": 565686867,
+        "active_ue_count": 0,
+        "throughput_mbps": 24569.0,
+        "latency_ms": 10.801826280412728,
+        "packet_loss_percent": 3.5649093056285546
+    },
+    {
+        "timestamp": "2025-09-21T10:57:48.416848",
+        "cpu_usage": 2.5,
+        "memory_usage": 40.4,
+        "network_io": 566015160,
+        "active_ue_count": 0,
+        "throughput_mbps": 13508.0,
+        "latency_ms": 16.608343112330058,
+        "packet_loss_percent": 0.9091011617653355
+    },
+    {
+        "timestamp": "2025-09-21T10:58:36.229576",
+        "cpu_usage": 4.6,
+        "memory_usage": 40.9,
+        "network_io": 566340585,
+        "active_ue_count": 0,
+        "throughput_mbps": 16974.0,
+        "latency_ms": 12.71217453478554,
+        "packet_loss_percent": 1.3518092268159765
+    },
+    {
+        "timestamp": "2025-09-21T10:59:23.613236",
+        "cpu_usage": 2.0,
+        "memory_usage": 40.7,
+        "network_io": 566670625,
+        "active_ue_count": 0,
+        "throughput_mbps": 19383.0,
+        "latency_ms": 5.822823190841194,
+        "packet_loss_percent": 4.651013738041035
+    },
+    {
+        "timestamp": "2025-09-21T11:00:11.060242",
+        "cpu_usage": 2.6,
+        "memory_usage": 40.6,
+        "network_io": 567014975,
+        "active_ue_count": 0,
+        "throughput_mbps": 18892.0,
+        "latency_ms": 4.626312354919076,
+        "packet_loss_percent": 1.5110956225323202
+    },
+    {
+        "timestamp": "2025-09-21T11:00:58.713102",
+        "cpu_usage": 1.0,
+        "memory_usage": 41.2,
+        "network_io": 567339981,
+        "active_ue_count": 0,
+        "throughput_mbps": 20847.0,
+        "latency_ms": 14.314481724249664,
+        "packet_loss_percent": 2.859144273170709
+    },
+    {
+        "timestamp": "2025-09-21T11:01:46.904104",
+        "cpu_usage": 2.0,
+        "memory_usage": 41.0,
+        "network_io": 567669632,
+        "active_ue_count": 0,
+        "throughput_mbps": 17500.0,
+        "latency_ms": 2.05373650520282,
+        "packet_loss_percent": 1.0713706105899607
+    },
+    {
+        "timestamp": "2025-09-21T11:02:27.428004",
+        "cpu_usage": 1.0,
+        "memory_usage": 41.1,
+        "network_io": 567995802,
+        "active_ue_count": 0,
+        "throughput_mbps": 14287.0,
+        "latency_ms": 5.953901419109689,
+        "packet_loss_percent": 0.7231177067916383
+    },
+    {
+        "timestamp": "2025-09-21T11:02:35.112664",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.9,
+        "network_io": 568025415,
+        "active_ue_count": 0,
+        "throughput_mbps": 21855.0,
+        "latency_ms": 10.199083079353064,
+        "packet_loss_percent": 0.517028279068038
+    },
+    {
+        "timestamp": "2025-09-21T11:02:54.280753",
+        "cpu_usage": 1.0,
+        "memory_usage": 41.2,
+        "network_io": 568282933,
+        "active_ue_count": 0,
+        "throughput_mbps": 13370.0,
+        "latency_ms": 10.640120100813727,
+        "packet_loss_percent": 2.2570948944292346
+    },
+    {
+        "timestamp": "2025-09-21T11:03:18.693640",
+        "cpu_usage": 14.4,
+        "memory_usage": 41.3,
+        "network_io": 568377645,
+        "active_ue_count": 0,
+        "throughput_mbps": 75.42377634980672,
+        "latency_ms": 7.665801279128622,
+        "packet_loss_percent": 0.673716800760662
+    },
+    {
+        "timestamp": "2025-09-21T11:03:22.000789",
+        "cpu_usage": 3.7,
+        "memory_usage": 41.3,
+        "network_io": 568374709,
+        "active_ue_count": 0,
+        "throughput_mbps": 13696.0,
+        "latency_ms": 3.594890132450444,
+        "packet_loss_percent": 0.7442954628986964
+    },
+    {
+        "timestamp": "2025-09-21T11:04:06.675302",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.7,
+        "network_io": 568708445,
+        "active_ue_count": 0,
+        "throughput_mbps": 19780.0,
+        "latency_ms": 6.4514531449515475,
+        "packet_loss_percent": 2.568781862554301
+    },
+    {
+        "timestamp": "2025-09-21T11:04:54.138375",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.2,
+        "network_io": 569037564,
+        "active_ue_count": 0,
+        "throughput_mbps": 19069.0,
+        "latency_ms": 13.46285028521962,
+        "packet_loss_percent": 1.6205200193347764
+    },
+    {
+        "timestamp": "2025-09-21T11:05:41.565703",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.4,
+        "network_io": 569368229,
+        "active_ue_count": 0,
+        "throughput_mbps": 28111.0,
+        "latency_ms": 7.324403642109934,
+        "packet_loss_percent": 0.9762165472894185
+    },
+    {
+        "timestamp": "2025-09-21T11:06:28.883861",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.4,
+        "network_io": 569686177,
+        "active_ue_count": 0,
+        "throughput_mbps": 24783.0,
+        "latency_ms": 13.869302710458188,
+        "packet_loss_percent": 0.14935221478812544
+    },
+    {
+        "timestamp": "2025-09-21T11:07:16.103935",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.6,
+        "network_io": 570019917,
+        "active_ue_count": 0,
+        "throughput_mbps": 25370.0,
+        "latency_ms": 13.557709881397095,
+        "packet_loss_percent": 2.997940206092799
+    },
+    {
+        "timestamp": "2025-09-21T11:08:03.260706",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.6,
+        "network_io": 570340411,
+        "active_ue_count": 0,
+        "throughput_mbps": 21808.0,
+        "latency_ms": 9.53538948106824,
+        "packet_loss_percent": 3.948334044861996
+    },
+    {
+        "timestamp": "2025-09-21T11:08:50.496921",
+        "cpu_usage": 47.7,
+        "memory_usage": 40.3,
+        "network_io": 570673450,
+        "active_ue_count": 0,
+        "throughput_mbps": 29747.0,
+        "latency_ms": 11.155218779343771,
+        "packet_loss_percent": 2.370463647062007
+    },
+    {
+        "timestamp": "2025-09-21T11:09:37.843906",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.3,
+        "network_io": 570996969,
+        "active_ue_count": 0,
+        "throughput_mbps": 21333.0,
+        "latency_ms": 1.0866389352178265,
+        "packet_loss_percent": 4.056018368636188
+    },
+    {
+        "timestamp": "2025-09-21T11:10:25.027508",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.5,
+        "network_io": 571335905,
+        "active_ue_count": 0,
+        "throughput_mbps": 29326.0,
+        "latency_ms": 5.513063543896559,
+        "packet_loss_percent": 2.760233710047413
+    },
+    {
+        "timestamp": "2025-09-21T11:11:12.216356",
+        "cpu_usage": 1.0,
+        "memory_usage": 41.1,
+        "network_io": 571658292,
+        "active_ue_count": 0,
+        "throughput_mbps": 27670.0,
+        "latency_ms": 3.1378674601099994,
+        "packet_loss_percent": 3.6794669196855074
+    },
+    {
+        "timestamp": "2025-09-21T11:11:59.305234",
+        "cpu_usage": 0.0,
+        "memory_usage": 41.1,
+        "network_io": 571973274,
+        "active_ue_count": 0,
+        "throughput_mbps": 26307.0,
+        "latency_ms": 6.993678706412553,
+        "packet_loss_percent": 4.781331187178706
+    },
+    {
+        "timestamp": "2025-09-21T11:12:46.634052",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.4,
+        "network_io": 572307591,
+        "active_ue_count": 0,
+        "throughput_mbps": 26247.0,
+        "latency_ms": 10.614698500289458,
+        "packet_loss_percent": 1.04602451729588
+    },
+    {
+        "timestamp": "2025-09-21T11:13:33.777718",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.4,
+        "network_io": 572630852,
+        "active_ue_count": 0,
+        "throughput_mbps": 23770.0,
+        "latency_ms": 16.108382196685852,
+        "packet_loss_percent": 2.328411119695662
+    },
+    {
+        "timestamp": "2025-09-21T11:14:21.126770",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.5,
+        "network_io": 572951215,
+        "active_ue_count": 0,
+        "throughput_mbps": 20810.0,
+        "latency_ms": 8.92212141090653,
+        "packet_loss_percent": 4.422974483514927
+    },
+    {
+        "timestamp": "2025-09-21T11:15:08.365896",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.8,
+        "network_io": 573276095,
+        "active_ue_count": 0,
+        "throughput_mbps": 26433.0,
+        "latency_ms": 8.243475411196151,
+        "packet_loss_percent": 1.075352145393984
+    },
+    {
+        "timestamp": "2025-09-21T11:15:55.649196",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.8,
+        "network_io": 573600461,
+        "active_ue_count": 0,
+        "throughput_mbps": 32072.0,
+        "latency_ms": 5.077678724189934,
+        "packet_loss_percent": 3.358335196024143
+    },
+    {
+        "timestamp": "2025-09-21T11:16:42.834722",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.5,
+        "network_io": 573925882,
+        "active_ue_count": 0,
+        "throughput_mbps": 24240.0,
+        "latency_ms": 5.266711711358914,
+        "packet_loss_percent": 2.14909113245687
+    },
+    {
+        "timestamp": "2025-09-21T11:17:29.979718",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.6,
+        "network_io": 574251328,
+        "active_ue_count": 0,
+        "throughput_mbps": 26624.0,
+        "latency_ms": 2.8879196024153027,
+        "packet_loss_percent": 1.0674905402378227
+    },
+    {
+        "timestamp": "2025-09-21T11:18:17.286436",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.7,
+        "network_io": 574581116,
+        "active_ue_count": 0,
+        "throughput_mbps": 26818.0,
+        "latency_ms": 6.209116754612244,
+        "packet_loss_percent": 4.403750010160022
+    },
+    {
+        "timestamp": "2025-09-21T11:19:04.471106",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.9,
+        "network_io": 574909834,
+        "active_ue_count": 0,
+        "throughput_mbps": 22179.0,
+        "latency_ms": 2.572929004212259,
+        "packet_loss_percent": 1.5709330322056476
+    },
+    {
+        "timestamp": "2025-09-21T11:19:51.666815",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.8,
+        "network_io": 575230597,
+        "active_ue_count": 0,
+        "throughput_mbps": 30054.0,
+        "latency_ms": 8.823089357486822,
+        "packet_loss_percent": 2.618973939636127
+    },
+    {
+        "timestamp": "2025-09-21T11:20:38.929599",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.6,
+        "network_io": 575556541,
+        "active_ue_count": 0,
+        "throughput_mbps": 24105.0,
+        "latency_ms": 12.763595297528688,
+        "packet_loss_percent": 3.249240202991474
+    },
+    {
+        "timestamp": "2025-09-21T11:21:26.187120",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.9,
+        "network_io": 575882891,
+        "active_ue_count": 0,
+        "throughput_mbps": 24026.0,
+        "latency_ms": 19.361885484629322,
+        "packet_loss_percent": 1.4804003669419257
+    },
+    {
+        "timestamp": "2025-09-21T11:22:13.305197",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.2,
+        "network_io": 576205451,
+        "active_ue_count": 0,
+        "throughput_mbps": 27927.0,
+        "latency_ms": 15.723354904754139,
+        "packet_loss_percent": 2.03272468891862
+    },
+    {
+        "timestamp": "2025-09-21T11:23:00.508390",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.7,
+        "network_io": 576538570,
+        "active_ue_count": 0,
+        "throughput_mbps": 23212.0,
+        "latency_ms": 16.117293968269102,
+        "packet_loss_percent": 3.8223282811909733
+    },
+    {
+        "timestamp": "2025-09-21T11:23:47.930257",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.7,
+        "network_io": 576863333,
+        "active_ue_count": 0,
+        "throughput_mbps": 27416.0,
+        "latency_ms": 4.536389070212198,
+        "packet_loss_percent": 1.9854195143361963
+    },
+    {
+        "timestamp": "2025-09-21T11:24:35.002097",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.8,
+        "network_io": 577187751,
+        "active_ue_count": 0,
+        "throughput_mbps": 23360.0,
+        "latency_ms": 18.49716721215385,
+        "packet_loss_percent": 1.9447965106868343
+    },
+    {
+        "timestamp": "2025-09-21T11:25:22.177626",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.8,
+        "network_io": 577522468,
+        "active_ue_count": 0,
+        "throughput_mbps": 28788.0,
+        "latency_ms": 13.543528873762218,
+        "packet_loss_percent": 2.2112934491080867
+    },
+    {
+        "timestamp": "2025-09-21T11:26:09.298258",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.7,
+        "network_io": 577838437,
+        "active_ue_count": 0,
+        "throughput_mbps": 26208.0,
+        "latency_ms": 1.8574675088736194,
+        "packet_loss_percent": 4.286994265677488
+    },
+    {
+        "timestamp": "2025-09-21T11:26:56.636406",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.8,
+        "network_io": 578168424,
+        "active_ue_count": 0,
+        "throughput_mbps": 28306.0,
+        "latency_ms": 14.413289416668444,
+        "packet_loss_percent": 4.861038085144803
+    },
+    {
+        "timestamp": "2025-09-21T11:27:43.825127",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.7,
+        "network_io": 578490900,
+        "active_ue_count": 0,
+        "throughput_mbps": 28507.0,
+        "latency_ms": 16.35974799200147,
+        "packet_loss_percent": 3.4680090412815896
+    },
+    {
+        "timestamp": "2025-09-21T11:28:30.969496",
+        "cpu_usage": 0.0,
+        "memory_usage": 40.7,
+        "network_io": 578813114,
+        "active_ue_count": 0,
+        "throughput_mbps": 27344.0,
+        "latency_ms": 19.553678784402585,
+        "packet_loss_percent": 0.5844103536047107
+    },
+    {
+        "timestamp": "2025-09-21T11:29:18.208556",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.7,
+        "network_io": 579134773,
+        "active_ue_count": 0,
+        "throughput_mbps": 29179.0,
+        "latency_ms": 8.606633089903106,
+        "packet_loss_percent": 0.863949723436121
+    },
+    {
+        "timestamp": "2025-09-21T11:30:05.427660",
+        "cpu_usage": 1.0,
+        "memory_usage": 40.6,
+        "network_io": 579469176,
+        "active_ue_count": 0,
+        "throughput_mbps": 26186.0,
+        "latency_ms": 11.615427628130469,
+        "packet_loss_percent": 1.8802823512636087
+    },
+    {
+        "timestamp": "2025-09-21T11:30:52.622930",
+        "cpu_usage": 1.5,
+        "memory_usage": 40.7,
+        "network_io": 579795631,
+        "active_ue_count": 0,
+        "throughput_mbps": 28447.0,
+        "latency_ms": 15.27422116051742,
+        "packet_loss_percent": 0.36617704751799096
+    },
+    {
+        "timestamp": "2025-09-21T11:31:39.704145",
+        "cpu_usage": 0.0,
+        "memory_usage": 41.0,
+        "network_io": 580112443,
+        "active_ue_count": 0,
+        "throughput_mbps": 27724.0,
+        "latency_ms": 14.457637089630307,
+        "packet_loss_percent": 0.5720245901748233
+    },
+    {
+        "timestamp": "2025-09-21T11:32:26.957362",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.7,
+        "network_io": 580441397,
+        "active_ue_count": 0,
+        "throughput_mbps": 25655.0,
+        "latency_ms": 8.509742928062884,
+        "packet_loss_percent": 2.4282975578942088
+    },
+    {
+        "timestamp": "2025-09-21T11:33:14.107552",
+        "cpu_usage": 0.5,
+        "memory_usage": 40.6,
+        "network_io": 580767292,
+        "active_ue_count": 0,
+        "throughput_mbps": 27776.0,
+        "latency_ms": 14.015519754069015,
+        "packet_loss_percent": 4.167330758818071
+    },
+    {
+        "timestamp": "2025-09-21T11:34:01.576312",
+        "cpu_usage": 39.4,
+        "memory_usage": 42.9,
+        "network_io": 581085791,
+        "active_ue_count": 0,
+        "throughput_mbps": 14297.0,
+        "latency_ms": 4.2881787985408835,
+        "packet_loss_percent": 3.7120729283948477
+    },
+    {
+        "timestamp": "2025-09-21T11:34:50.111336",
+        "cpu_usage": 17.9,
+        "memory_usage": 54.8,
+        "network_io": 581571066,
+        "active_ue_count": 0,
+        "throughput_mbps": 20221.0,
+        "latency_ms": 19.52989472553531,
+        "packet_loss_percent": 2.033738507180312
+    },
+    {
+        "timestamp": "2025-09-21T11:35:37.652981",
+        "cpu_usage": 40.4,
+        "memory_usage": 55.1,
+        "network_io": 581976805,
+        "active_ue_count": 0,
+        "throughput_mbps": 14685.0,
+        "latency_ms": 5.7732550121975335,
+        "packet_loss_percent": 4.04854761413309
+    },
+    {
+        "timestamp": "2025-09-21T11:36:25.002829",
+        "cpu_usage": 1.5,
+        "memory_usage": 55.2,
+        "network_io": 582325929,
+        "active_ue_count": 0,
+        "throughput_mbps": 17505.0,
+        "latency_ms": 11.003848955167788,
+        "packet_loss_percent": 0.10239878115569534
+    },
+    {
+        "timestamp": "2025-09-21T11:37:12.365370",
+        "cpu_usage": 2.0,
+        "memory_usage": 54.8,
+        "network_io": 582657100,
+        "active_ue_count": 0,
+        "throughput_mbps": 20545.0,
+        "latency_ms": 10.052640420095152,
+        "packet_loss_percent": 0.9600759214070831
+    },
+    {
+        "timestamp": "2025-09-21T11:37:59.899644",
+        "cpu_usage": 10.4,
+        "memory_usage": 55.6,
+        "network_io": 583036505,
+        "active_ue_count": 0,
+        "throughput_mbps": 23843.0,
+        "latency_ms": 9.734115716466126,
+        "packet_loss_percent": 3.7604254684444443
+    },
+    {
+        "timestamp": "2025-09-21T11:38:47.243853",
+        "cpu_usage": 0.0,
+        "memory_usage": 55.5,
+        "network_io": 583394207,
+        "active_ue_count": 0,
+        "throughput_mbps": 27774.0,
+        "latency_ms": 1.6875459003680002,
+        "packet_loss_percent": 4.541672306863088
+    },
+    {
+        "timestamp": "2025-09-21T15:16:35.957544",
+        "cpu_usage": 2.5,
+        "memory_usage": 44.5,
+        "network_io": 1484774,
+        "active_ue_count": 0,
+        "throughput_mbps": 34366.0,
+        "latency_ms": 14.250524426220908,
+        "packet_loss_percent": 1.9964697153214135
+    },
+    {
+        "timestamp": "2025-09-21T15:16:54.505161",
+        "cpu_usage": 0.0,
+        "memory_usage": 44.6,
+        "network_io": 1553529,
+        "active_ue_count": 0,
+        "throughput_mbps": 36958.0,
+        "latency_ms": 7.163668765594281,
+        "packet_loss_percent": 4.356603071650234
+    },
+    {
+        "timestamp": "2025-09-21T15:17:13.150143",
+        "cpu_usage": 0.0,
+        "memory_usage": 44.7,
+        "network_io": 1620279,
+        "active_ue_count": 0,
+        "throughput_mbps": 34000.0,
+        "latency_ms": 4.932089252856446,
+        "packet_loss_percent": 1.0355249075613582
+    },
+    {
+        "timestamp": "2025-09-21T15:17:31.782691",
+        "cpu_usage": 0.0,
+        "memory_usage": 44.9,
+        "network_io": 1686886,
+        "active_ue_count": 0,
+        "throughput_mbps": 33301.0,
+        "latency_ms": 12.877860232024021,
+        "packet_loss_percent": 0.814605483393534
+    },
+    {
+        "timestamp": "2025-09-21T15:17:50.402973",
+        "cpu_usage": 6.6,
+        "memory_usage": 44.6,
+        "network_io": 1749190,
+        "active_ue_count": 0,
+        "throughput_mbps": 35036.0,
+        "latency_ms": 19.362439316085943,
+        "packet_loss_percent": 2.2579851159189026
+    },
+    {
+        "timestamp": "2025-09-21T15:18:08.968423",
+        "cpu_usage": 3.5,
+        "memory_usage": 44.6,
+        "network_io": 1820151,
+        "active_ue_count": 0,
+        "throughput_mbps": 27730.0,
+        "latency_ms": 12.735550681092368,
+        "packet_loss_percent": 0.9016802034051125
+    },
+    {
+        "timestamp": "2025-09-21T15:18:27.590400",
+        "cpu_usage": 42.9,
+        "memory_usage": 46.5,
+        "network_io": 1874378,
+        "active_ue_count": 0,
+        "throughput_mbps": 30642.0,
+        "latency_ms": 7.320342487855706,
+        "packet_loss_percent": 0.3548049306574802
+    },
+    {
+        "timestamp": "2025-09-21T15:18:46.144647",
+        "cpu_usage": 26.2,
+        "memory_usage": 46.5,
+        "network_io": 1939307,
+        "active_ue_count": 0,
+        "throughput_mbps": 29621.0,
+        "latency_ms": 8.03709321075519,
+        "packet_loss_percent": 2.629479202305369
+    },
+    {
+        "timestamp": "2025-09-21T15:19:04.686969",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.6,
+        "network_io": 2006469,
+        "active_ue_count": 0,
+        "throughput_mbps": 33523.0,
+        "latency_ms": 12.07078337994471,
+        "packet_loss_percent": 2.7978240061924815
+    },
+    {
+        "timestamp": "2025-09-21T15:19:23.269763",
+        "cpu_usage": 19.8,
+        "memory_usage": 46.6,
+        "network_io": 2074135,
+        "active_ue_count": 0,
+        "throughput_mbps": 30582.0,
+        "latency_ms": 11.189324958316197,
+        "packet_loss_percent": 1.1397719417142693
+    },
+    {
+        "timestamp": "2025-09-21T15:19:41.821252",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.1,
+        "network_io": 2140446,
+        "active_ue_count": 0,
+        "throughput_mbps": 36232.0,
+        "latency_ms": 5.47149794549861,
+        "packet_loss_percent": 0.9515022355547409
+    },
+    {
+        "timestamp": "2025-09-21T15:20:00.379853",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.2,
+        "network_io": 2205292,
+        "active_ue_count": 0,
+        "throughput_mbps": 31735.0,
+        "latency_ms": 14.055889061118947,
+        "packet_loss_percent": 1.1350688625390992
+    },
+    {
+        "timestamp": "2025-09-21T15:20:18.959792",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.2,
+        "network_io": 2275576,
+        "active_ue_count": 0,
+        "throughput_mbps": 34219.0,
+        "latency_ms": 12.399787690279672,
+        "packet_loss_percent": 4.625231883287924
+    },
+    {
+        "timestamp": "2025-09-21T15:20:37.505664",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.3,
+        "network_io": 2331510,
+        "active_ue_count": 0,
+        "throughput_mbps": 34933.0,
+        "latency_ms": 17.649186246350645,
+        "packet_loss_percent": 2.829808950049739
+    },
+    {
+        "timestamp": "2025-09-21T15:20:56.073442",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.3,
+        "network_io": 2396283,
+        "active_ue_count": 0,
+        "throughput_mbps": 30054.0,
+        "latency_ms": 9.943093265860998,
+        "packet_loss_percent": 0.01776402592944537
+    },
+    {
+        "timestamp": "2025-09-21T15:21:14.868124",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.8,
+        "network_io": 2464004,
+        "active_ue_count": 0,
+        "throughput_mbps": 33955.0,
+        "latency_ms": 12.178720929313986,
+        "packet_loss_percent": 3.1363534420359915
+    },
+    {
+        "timestamp": "2025-09-21T15:22:02.228983",
+        "cpu_usage": 3.0,
+        "memory_usage": 47.0,
+        "network_io": 2807010,
+        "active_ue_count": 0,
+        "throughput_mbps": 27146.0,
+        "latency_ms": 3.437143510470882,
+        "packet_loss_percent": 4.825665373176448
+    },
+    {
+        "timestamp": "2025-09-21T15:22:21.879262",
+        "cpu_usage": 4.5,
+        "memory_usage": 46.7,
+        "network_io": 3060844,
+        "active_ue_count": 0,
+        "throughput_mbps": 32948.0,
+        "latency_ms": 3.8891992085583658,
+        "packet_loss_percent": 0.661446967850649
+    },
+    {
+        "timestamp": "2025-09-21T15:22:44.557409",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.7,
+        "network_io": 3156504,
+        "active_ue_count": 0,
+        "throughput_mbps": 47.97846395298948,
+        "latency_ms": 17.218793293109158,
+        "packet_loss_percent": 4.360336978754969
+    },
+    {
+        "timestamp": "2025-09-21T15:22:48.444181",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.7,
+        "network_io": 3144386,
+        "active_ue_count": 0,
+        "throughput_mbps": 32472.0,
+        "latency_ms": 6.061201741425891,
+        "packet_loss_percent": 3.0808827939795598
+    },
+    {
+        "timestamp": "2025-09-21T15:23:14.983009",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.2,
+        "network_io": 3415312,
+        "active_ue_count": 0,
+        "throughput_mbps": 40910.0,
+        "latency_ms": 1.864891392257852,
+        "packet_loss_percent": 1.072997885300289
+    },
+    {
+        "timestamp": "2025-09-21T15:23:31.640732",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.5,
+        "network_io": 3481631,
+        "active_ue_count": 0,
+        "throughput_mbps": 41481.0,
+        "latency_ms": 8.688167261385328,
+        "packet_loss_percent": 2.324748349170245
+    },
+    {
+        "timestamp": "2025-09-21T15:23:41.536585",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.6,
+        "network_io": 3513091,
+        "active_ue_count": 0,
+        "throughput_mbps": 35278.0,
+        "latency_ms": 1.0407325881123526,
+        "packet_loss_percent": 2.6771725591337088
+    },
+    {
+        "timestamp": "2025-09-21T15:24:08.076525",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.0,
+        "network_io": 3775300,
+        "active_ue_count": 0,
+        "throughput_mbps": 41344.0,
+        "latency_ms": 19.749242258959836,
+        "packet_loss_percent": 4.398543447048965
+    },
+    {
+        "timestamp": "2025-09-21T15:24:18.724828",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.9,
+        "network_io": 3815180,
+        "active_ue_count": 0,
+        "throughput_mbps": 37113.0,
+        "latency_ms": 6.575251771615901,
+        "packet_loss_percent": 2.1431545130741676
+    },
+    {
+        "timestamp": "2025-09-21T15:25:05.664249",
+        "cpu_usage": 0.0,
+        "memory_usage": 46.9,
+        "network_io": 4156948,
+        "active_ue_count": 0,
+        "throughput_mbps": 42799.0,
+        "latency_ms": 10.54308318435938,
+        "packet_loss_percent": 2.9457211911438637
+    },
+    {
+        "timestamp": "2025-09-21T15:25:52.575187",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.0,
+        "network_io": 4488747,
+        "active_ue_count": 0,
+        "throughput_mbps": 41569.0,
+        "latency_ms": 9.929720565976934,
+        "packet_loss_percent": 4.412844834113783
+    },
+    {
+        "timestamp": "2025-09-21T15:26:39.416952",
+        "cpu_usage": 1.0,
+        "memory_usage": 46.1,
+        "network_io": 4813778,
+        "active_ue_count": 0,
+        "throughput_mbps": 43155.0,
+        "latency_ms": 18.359400211642246,
+        "packet_loss_percent": 3.998321817134067
+    },
+    {
+        "timestamp": "2025-09-21T15:27:26.370788",
+        "cpu_usage": 1.5,
+        "memory_usage": 46.3,
+        "network_io": 5126917,
+        "active_ue_count": 0,
+        "throughput_mbps": 44303.0,
+        "latency_ms": 8.945399350195185,
+        "packet_loss_percent": 2.129932634423189
+    },
+    {
+        "timestamp": "2025-09-21T15:28:13.309258",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.9,
+        "network_io": 5456054,
+        "active_ue_count": 0,
+        "throughput_mbps": 43885.0,
+        "latency_ms": 5.220572167708229,
+        "packet_loss_percent": 0.10329020234173536
+    },
+    {
+        "timestamp": "2025-09-21T15:29:00.343243",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.3,
+        "network_io": 5790569,
+        "active_ue_count": 0,
+        "throughput_mbps": 45616.0,
+        "latency_ms": 9.92283969930588,
+        "packet_loss_percent": 4.558794259255118
+    },
+    {
+        "timestamp": "2025-09-21T15:29:47.381237",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.0,
+        "network_io": 6127879,
+        "active_ue_count": 0,
+        "throughput_mbps": 42931.0,
+        "latency_ms": 10.403372341067355,
+        "packet_loss_percent": 4.450018741790485
+    },
+    {
+        "timestamp": "2025-09-21T15:30:34.384700",
+        "cpu_usage": 2.1,
+        "memory_usage": 47.1,
+        "network_io": 6559680,
+        "active_ue_count": 0,
+        "throughput_mbps": 36192.0,
+        "latency_ms": 11.133529638130748,
+        "packet_loss_percent": 2.144696279043478
+    },
+    {
+        "timestamp": "2025-09-21T15:31:21.275380",
+        "cpu_usage": 6.0,
+        "memory_usage": 47.7,
+        "network_io": 7109838,
+        "active_ue_count": 0,
+        "throughput_mbps": 46090.0,
+        "latency_ms": 3.8717194716434817,
+        "packet_loss_percent": 1.0568390793981979
+    },
+    {
+        "timestamp": "2025-09-21T15:32:08.222446",
+        "cpu_usage": 0.5,
+        "memory_usage": 46.6,
+        "network_io": 7613089,
+        "active_ue_count": 0,
+        "throughput_mbps": 45291.0,
+        "latency_ms": 16.074582055857537,
+        "packet_loss_percent": 2.3738438580287498
+    },
+    {
+        "timestamp": "2025-09-21T15:32:55.137111",
+        "cpu_usage": 38.5,
+        "memory_usage": 47.7,
+        "network_io": 8042129,
+        "active_ue_count": 0,
+        "throughput_mbps": 45806.0,
+        "latency_ms": 4.572963391258147,
+        "packet_loss_percent": 3.366052234044093
+    },
+    {
+        "timestamp": "2025-09-21T15:33:42.047426",
+        "cpu_usage": 2.6,
+        "memory_usage": 47.7,
+        "network_io": 8364630,
+        "active_ue_count": 0,
+        "throughput_mbps": 41533.0,
+        "latency_ms": 5.962356730098774,
+        "packet_loss_percent": 0.9693468586506993
+    },
+    {
+        "timestamp": "2025-09-21T15:34:29.025924",
+        "cpu_usage": 4.5,
+        "memory_usage": 47.8,
+        "network_io": 8681672,
+        "active_ue_count": 0,
+        "throughput_mbps": 43333.0,
+        "latency_ms": 10.376423740987049,
+        "packet_loss_percent": 2.485201940646128
+    },
+    {
+        "timestamp": "2025-09-21T15:35:15.973493",
+        "cpu_usage": 3.0,
+        "memory_usage": 47.7,
+        "network_io": 9010766,
+        "active_ue_count": 0,
+        "throughput_mbps": 39312.0,
+        "latency_ms": 17.868433243010262,
+        "packet_loss_percent": 0.8431476240759461
+    },
+    {
+        "timestamp": "2025-09-21T15:35:57.944762",
+        "cpu_usage": 5.6,
+        "memory_usage": 48.2,
+        "network_io": 9359000,
+        "active_ue_count": 0,
+        "throughput_mbps": 158.31642482179123,
+        "latency_ms": 14.969701860170844,
+        "packet_loss_percent": 3.2939239848104416
+    },
+    {
+        "timestamp": "2025-09-21T15:36:02.440671",
+        "cpu_usage": 3.0,
+        "memory_usage": 48.1,
+        "network_io": 9355570,
+        "active_ue_count": 0,
+        "throughput_mbps": 38540.0,
+        "latency_ms": 15.246971596607887,
+        "packet_loss_percent": 3.207243388585156
+    },
+    {
+        "timestamp": "2025-09-21T15:36:46.063455",
+        "cpu_usage": 3.4,
+        "memory_usage": 47.2,
+        "network_io": 9678442,
+        "active_ue_count": 0,
+        "throughput_mbps": 42492.0,
+        "latency_ms": 13.926879788978663,
+        "packet_loss_percent": 3.222482842948986
+    },
+    {
+        "timestamp": "2025-09-21T15:37:28.072985",
+        "cpu_usage": 2.5,
+        "memory_usage": 48.2,
+        "network_io": 10021149,
+        "active_ue_count": 0,
+        "throughput_mbps": 162.98224298747348,
+        "latency_ms": 6.466037663714606,
+        "packet_loss_percent": 1.2152167276802222
+    },
+    {
+        "timestamp": "2025-09-21T15:37:30.750819",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.1,
+        "network_io": 10012085,
+        "active_ue_count": 0,
+        "throughput_mbps": 41276.0,
+        "latency_ms": 9.478439319364226,
+        "packet_loss_percent": 4.917088534856054
+    },
+    {
+        "timestamp": "2025-09-21T15:38:07.275277",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.3,
+        "network_io": 10335096,
+        "active_ue_count": 0,
+        "throughput_mbps": 44656.0,
+        "latency_ms": 5.680348031552908,
+        "packet_loss_percent": 3.430305554273528
+    },
+    {
+        "timestamp": "2025-09-21T15:38:15.016902",
+        "cpu_usage": 0.5,
+        "memory_usage": 48.4,
+        "network_io": 10364279,
+        "active_ue_count": 0,
+        "throughput_mbps": 38866.0,
+        "latency_ms": 11.402151212780902,
+        "packet_loss_percent": 3.1506008020717866
+    },
+    {
+        "timestamp": "2025-09-21T15:38:33.791665",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.8,
+        "network_io": 10744797,
+        "active_ue_count": 0,
+        "throughput_mbps": 40990.0,
+        "latency_ms": 4.318357263452602,
+        "packet_loss_percent": 3.7662431657003186
+    },
+    {
+        "timestamp": "2025-09-21T15:38:57.285763",
+        "cpu_usage": 2.0,
+        "memory_usage": 48.8,
+        "network_io": 10839279,
+        "active_ue_count": 0,
+        "throughput_mbps": 194.79657566265757,
+        "latency_ms": 4.961741526423687,
+        "packet_loss_percent": 2.5764202891548504
+    },
+    {
+        "timestamp": "2025-09-21T15:39:00.371572",
+        "cpu_usage": 1.5,
+        "memory_usage": 48.8,
+        "network_io": 10834032,
+        "active_ue_count": 0,
+        "throughput_mbps": 22713.0,
+        "latency_ms": 8.063419557561971,
+        "packet_loss_percent": 4.36291568046612
+    },
+    {
+        "timestamp": "2025-09-21T15:39:27.454859",
+        "cpu_usage": 3.5,
+        "memory_usage": 48.9,
+        "network_io": 11102662,
+        "active_ue_count": 0,
+        "throughput_mbps": 14983.0,
+        "latency_ms": 4.548660742972351,
+        "packet_loss_percent": 2.4885435717368427
+    },
+    {
+        "timestamp": "2025-09-21T15:39:44.982194",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.8,
+        "network_io": 11169073,
+        "active_ue_count": 0,
+        "throughput_mbps": 19711.0,
+        "latency_ms": 15.643573556000064,
+        "packet_loss_percent": 0.30546783570089275
+    },
+    {
+        "timestamp": "2025-09-21T15:39:54.158203",
+        "cpu_usage": 2.0,
+        "memory_usage": 48.9,
+        "network_io": 11199677,
+        "active_ue_count": 0,
+        "throughput_mbps": 23680.0,
+        "latency_ms": 4.8427590144923425,
+        "packet_loss_percent": 3.649704982442022
+    },
+    {
+        "timestamp": "2025-09-21T15:40:20.750570",
+        "cpu_usage": 1.5,
+        "memory_usage": 47.8,
+        "network_io": 11470095,
+        "active_ue_count": 0,
+        "throughput_mbps": 33360.0,
+        "latency_ms": 16.121882147368943,
+        "packet_loss_percent": 4.504776070224688
+    },
+    {
+        "timestamp": "2025-09-21T15:40:32.586007",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.8,
+        "network_io": 11509424,
+        "active_ue_count": 0,
+        "throughput_mbps": 20925.0,
+        "latency_ms": 6.433505322752406,
+        "packet_loss_percent": 3.575465761935457
+    },
+    {
+        "timestamp": "2025-09-21T15:40:47.820377",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.8,
+        "network_io": 11554787,
+        "active_ue_count": 0,
+        "throughput_mbps": 18965.0,
+        "latency_ms": 18.903229504430815,
+        "packet_loss_percent": 1.093494506153434
+    },
+    {
+        "timestamp": "2025-09-21T15:41:14.767512",
+        "cpu_usage": 4.1,
+        "memory_usage": 47.9,
+        "network_io": 11838844,
+        "active_ue_count": 0,
+        "throughput_mbps": 16444.0,
+        "latency_ms": 1.1375879067499794,
+        "packet_loss_percent": 3.6960940549774293
+    },
+    {
+        "timestamp": "2025-09-21T15:41:20.194421",
+        "cpu_usage": 5.6,
+        "memory_usage": 47.9,
+        "network_io": 11862426,
+        "active_ue_count": 0,
+        "throughput_mbps": 24335.0,
+        "latency_ms": 7.05877529751027,
+        "packet_loss_percent": 2.621826539635377
+    },
+    {
+        "timestamp": "2025-09-21T15:41:41.428422",
+        "cpu_usage": 0.5,
+        "memory_usage": 47.8,
+        "network_io": 12112634,
+        "active_ue_count": 0,
+        "throughput_mbps": 24708.0,
+        "latency_ms": 14.314306834829246,
+        "packet_loss_percent": 0.8202426560032794
+    },
+    {
+        "timestamp": "2025-09-21T15:42:03.344049",
+        "cpu_usage": 4.0,
+        "memory_usage": 47.9,
+        "network_io": 12198692,
+        "active_ue_count": 0,
+        "throughput_mbps": 107.73968601491839,
+        "latency_ms": 8.572185301532773,
+        "packet_loss_percent": 1.430693680521048
+    },
+    {
+        "timestamp": "2025-09-21T15:42:07.609021",
+        "cpu_usage": 1.0,
+        "memory_usage": 47.8,
+        "network_io": 12193972,
+        "active_ue_count": 0,
+        "throughput_mbps": 27842.0,
+        "latency_ms": 5.30843244173229,
+        "packet_loss_percent": 1.1017551441618278
+    },
+    {
+        "timestamp": "2025-09-21T15:42:30.127652",
+        "cpu_usage": 1.0,
+        "memory_usage": 48.9,
+        "network_io": 12469793,
+        "active_ue_count": 0,
+        "throughput_mbps": 24852.0,
+        "latency_ms": 5.495068485715984,
+        "packet_loss_percent": 0.6233997909163008
+    },
+    {
+        "timestamp": "2025-09-21T19:32:34.165757",
+        "cpu_usage": 6.1,
+        "memory_usage": 44.1,
+        "network_io": 1775737,
+        "active_ue_count": 0,
+        "throughput_mbps": 41811.0,
+        "latency_ms": 19.95649559449218,
+        "packet_loss_percent": 0.1678133129282705
+    },
+    {
+        "timestamp": "2025-09-21T19:32:52.710340",
+        "cpu_usage": 5.1,
+        "memory_usage": 44.3,
+        "network_io": 1840008,
+        "active_ue_count": 0,
+        "throughput_mbps": 26565.0,
+        "latency_ms": 12.05104520915353,
+        "packet_loss_percent": 1.4406939163618604
+    },
+    {
+        "timestamp": "2025-09-21T19:33:11.372687",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.6,
+        "network_io": 1906118,
+        "active_ue_count": 0,
+        "throughput_mbps": 24603.0,
+        "latency_ms": 7.3709438264746066,
+        "packet_loss_percent": 0.9505504896619493
+    },
+    {
+        "timestamp": "2025-09-21T19:33:30.034755",
+        "cpu_usage": 42.3,
+        "memory_usage": 46.2,
+        "network_io": 1964138,
+        "active_ue_count": 0,
+        "throughput_mbps": 28245.0,
+        "latency_ms": 14.642671948752561,
+        "packet_loss_percent": 1.8919027216857043
+    },
+    {
+        "timestamp": "2025-09-21T19:33:48.778968",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.6,
+        "network_io": 2026251,
+        "active_ue_count": 0,
+        "throughput_mbps": 27092.0,
+        "latency_ms": 2.848181860007346,
+        "packet_loss_percent": 4.416566138373633
+    },
+    {
+        "timestamp": "2025-09-21T19:34:07.836652",
+        "cpu_usage": 8.2,
+        "memory_usage": 45.4,
+        "network_io": 2095509,
+        "active_ue_count": 0,
+        "throughput_mbps": 27904.0,
+        "latency_ms": 18.346552527571856,
+        "packet_loss_percent": 0.4718870221168914
+    },
+    {
+        "timestamp": "2025-09-21T19:34:26.806536",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.4,
+        "network_io": 2162970,
+        "active_ue_count": 0,
+        "throughput_mbps": 23460.0,
+        "latency_ms": 10.816484657237018,
+        "packet_loss_percent": 4.826903320275716
+    },
+    {
+        "timestamp": "2025-09-21T19:34:45.410948",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.5,
+        "network_io": 2233561,
+        "active_ue_count": 0,
+        "throughput_mbps": 25559.0,
+        "latency_ms": 19.30687463125883,
+        "packet_loss_percent": 3.318916420230891
+    },
+    {
+        "timestamp": "2025-09-21T19:35:04.014585",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.5,
+        "network_io": 2294582,
+        "active_ue_count": 0,
+        "throughput_mbps": 28811.0,
+        "latency_ms": 7.829753448868779,
+        "packet_loss_percent": 0.27867188474009486
+    },
+    {
+        "timestamp": "2025-09-21T19:35:22.652495",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.6,
+        "network_io": 2363685,
+        "active_ue_count": 0,
+        "throughput_mbps": 28374.0,
+        "latency_ms": 12.426777843373982,
+        "packet_loss_percent": 2.9244770949806655
+    },
+    {
+        "timestamp": "2025-09-21T19:35:41.426996",
+        "cpu_usage": 0.0,
+        "memory_usage": 45.6,
+        "network_io": 2428030,
+        "active_ue_count": 0,
+        "throughput_mbps": 28390.0,
+        "latency_ms": 5.604105954178952,
+        "packet_loss_percent": 3.6777987424649776
+    },
+    {
+        "timestamp": "2025-09-21T19:36:00.247026",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.6,
+        "network_io": 2490458,
+        "active_ue_count": 0,
+        "throughput_mbps": 24334.0,
+        "latency_ms": 14.663076981579797,
+        "packet_loss_percent": 2.9346403365309888
+    },
+    {
+        "timestamp": "2025-09-21T19:36:20.668855",
+        "cpu_usage": 2.6,
+        "memory_usage": 45.7,
+        "network_io": 2552166,
+        "active_ue_count": 0,
+        "throughput_mbps": 22935.0,
+        "latency_ms": 14.501507508456108,
+        "packet_loss_percent": 1.4197567252218934
+    },
+    {
+        "timestamp": "2025-09-21T19:36:39.485498",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.7,
+        "network_io": 2807980,
+        "active_ue_count": 0,
+        "throughput_mbps": 22874.0,
+        "latency_ms": 8.126670291940568,
+        "packet_loss_percent": 1.1581525545144389
+    },
+    {
+        "timestamp": "2025-09-21T19:36:58.172853",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.8,
+        "network_io": 2872641,
+        "active_ue_count": 0,
+        "throughput_mbps": 25334.0,
+        "latency_ms": 6.878197849593899,
+        "packet_loss_percent": 3.5514017058595773
+    },
+    {
+        "timestamp": "2025-09-21T19:37:17.167027",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.7,
+        "network_io": 2939466,
+        "active_ue_count": 0,
+        "throughput_mbps": 29094.0,
+        "latency_ms": 13.552499865911145,
+        "packet_loss_percent": 4.411070681176646
+    },
+    {
+        "timestamp": "2025-09-21T19:38:04.700012",
+        "cpu_usage": 7.6,
+        "memory_usage": 45.5,
+        "network_io": 3271398,
+        "active_ue_count": 0,
+        "throughput_mbps": 17563.0,
+        "latency_ms": 14.372453126744187,
+        "packet_loss_percent": 1.5982042851755347
+    },
+    {
+        "timestamp": "2025-09-21T19:38:48.414572",
+        "cpu_usage": 93.3,
+        "memory_usage": 90.5,
+        "network_io": 191740980,
+        "active_ue_count": 0,
+        "throughput_mbps": 104.51948209795768,
+        "latency_ms": 19.631137864493052,
+        "packet_loss_percent": 4.227826724756444
+    },
+    {
+        "timestamp": "2025-09-21T19:39:36.550770",
+        "cpu_usage": 48.9,
+        "memory_usage": 89.4,
+        "network_io": 396517026,
+        "active_ue_count": 0,
+        "throughput_mbps": 23145.0,
+        "latency_ms": 11.2402193992934,
+        "packet_loss_percent": 3.996650613080766
+    },
+    {
+        "timestamp": "2025-09-21T19:40:24.046083",
+        "cpu_usage": 47.0,
+        "memory_usage": 90.1,
+        "network_io": 396853217,
+        "active_ue_count": 0,
+        "throughput_mbps": 16991.0,
+        "latency_ms": 5.788805193042727,
+        "packet_loss_percent": 4.570057848817121
+    },
+    {
+        "timestamp": "2025-09-21T19:41:12.243153",
+        "cpu_usage": 48.1,
+        "memory_usage": 90.0,
+        "network_io": 397190594,
+        "active_ue_count": 0,
+        "throughput_mbps": 19930.0,
+        "latency_ms": 18.219995378054932,
+        "packet_loss_percent": 3.378535248722037
+    },
+    {
+        "timestamp": "2025-09-21T19:42:00.405119",
+        "cpu_usage": 43.9,
+        "memory_usage": 89.9,
+        "network_io": 397513931,
+        "active_ue_count": 0,
+        "throughput_mbps": 13634.0,
+        "latency_ms": 4.677901420562036,
+        "packet_loss_percent": 4.0082995159366535
+    },
+    {
+        "timestamp": "2025-09-21T19:42:48.912702",
+        "cpu_usage": 50.0,
+        "memory_usage": 90.2,
+        "network_io": 397851987,
+        "active_ue_count": 0,
+        "throughput_mbps": 14629.0,
+        "latency_ms": 12.202444782159086,
+        "packet_loss_percent": 4.614327944365936
+    },
+    {
+        "timestamp": "2025-09-21T19:43:40.165425",
+        "cpu_usage": 90.0,
+        "memory_usage": 94.1,
+        "network_io": 398192022,
+        "active_ue_count": 0,
+        "throughput_mbps": 17346.0,
+        "latency_ms": 19.638710869797738,
+        "packet_loss_percent": 0.07967502990719355
+    },
+    {
+        "timestamp": "2025-09-21T19:44:31.844400",
+        "cpu_usage": 96.7,
+        "memory_usage": 94.4,
+        "network_io": 613576134,
+        "active_ue_count": 0,
+        "throughput_mbps": 43.83064876513355,
+        "latency_ms": 7.783901862104124,
+        "packet_loss_percent": 3.512848222273142
+    },
+    {
+        "timestamp": "2025-09-21T19:45:20.555136",
+        "cpu_usage": 83.5,
+        "memory_usage": 94.5,
+        "network_io": 1184121025,
+        "active_ue_count": 0,
+        "throughput_mbps": 19241.0,
+        "latency_ms": 7.60566263322031,
+        "packet_loss_percent": 1.6835297255085502
+    },
+    {
+        "timestamp": "2025-09-21T19:46:08.362886",
+        "cpu_usage": 51.5,
+        "memory_usage": 94.5,
+        "network_io": 1184456372,
+        "active_ue_count": 0,
+        "throughput_mbps": 14657.0,
+        "latency_ms": 11.2780534829997,
+        "packet_loss_percent": 3.125730611033522
+    },
+    {
+        "timestamp": "2025-09-21T19:46:56.307045",
+        "cpu_usage": 49.5,
+        "memory_usage": 93.4,
+        "network_io": 1184791085,
+        "active_ue_count": 0,
+        "throughput_mbps": 21324.0,
+        "latency_ms": 4.5182566898469405,
+        "packet_loss_percent": 0.7471247334910758
+    },
+    {
+        "timestamp": "2025-09-21T19:47:44.297358",
+        "cpu_usage": 52.3,
+        "memory_usage": 94.1,
+        "network_io": 1185112814,
+        "active_ue_count": 0,
+        "throughput_mbps": 17978.0,
+        "latency_ms": 7.588251134207134,
+        "packet_loss_percent": 4.916940296675236
+    },
+    {
+        "timestamp": "2025-09-21T19:48:32.365276",
+        "cpu_usage": 49.7,
+        "memory_usage": 94.2,
+        "network_io": 1185437860,
+        "active_ue_count": 0,
+        "throughput_mbps": 14185.0,
+        "latency_ms": 10.300406812763418,
+        "packet_loss_percent": 0.16390201140528027
+    },
+    {
+        "timestamp": "2025-09-21T19:49:20.699271",
+        "cpu_usage": 71.0,
+        "memory_usage": 43.2,
+        "network_io": 1185760890,
+        "active_ue_count": 0,
+        "throughput_mbps": 17755.0,
+        "latency_ms": 6.167741262425341,
+        "packet_loss_percent": 0.8051727828933852
+    },
+    {
+        "timestamp": "2025-09-21T20:01:01.934056",
+        "cpu_usage": 2.1,
+        "memory_usage": 42.2,
+        "network_io": 395078976,
+        "active_ue_count": 0,
+        "throughput_mbps": 71.8005007614552,
+        "latency_ms": 3.6456212566879675,
+        "packet_loss_percent": 2.255159556176476
+    },
+    {
+        "timestamp": "2025-09-21T20:01:23.507044",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395150846,
+        "active_ue_count": 0,
+        "throughput_mbps": 87.38986044360416,
+        "latency_ms": 12.437036547513356,
+        "packet_loss_percent": 3.243536412624242
+    },
+    {
+        "timestamp": "2025-09-21T20:01:45.079884",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395221594,
+        "active_ue_count": 0,
+        "throughput_mbps": 191.81495290366306,
+        "latency_ms": 11.761382435435046,
+        "packet_loss_percent": 1.1066593143130643
+    },
+    {
+        "timestamp": "2025-09-21T20:02:06.672735",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395290701,
+        "active_ue_count": 0,
+        "throughput_mbps": 197.1004681687059,
+        "latency_ms": 12.921087143177033,
+        "packet_loss_percent": 4.69016816668973
+    },
+    {
+        "timestamp": "2025-09-21T20:02:28.273284",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.8,
+        "network_io": 395359783,
+        "active_ue_count": 0,
+        "throughput_mbps": 80.14471203149226,
+        "latency_ms": 3.477821698799494,
+        "packet_loss_percent": 2.0233289290895313
+    },
+    {
+        "timestamp": "2025-09-21T20:02:50.060316",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395440581,
+        "active_ue_count": 0,
+        "throughput_mbps": 44.00036513867081,
+        "latency_ms": 14.312592824853914,
+        "packet_loss_percent": 4.492956970220449
+    },
+    {
+        "timestamp": "2025-09-21T20:03:11.778012",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395521898,
+        "active_ue_count": 0,
+        "throughput_mbps": 39.74498146903005,
+        "latency_ms": 8.815822984159887,
+        "packet_loss_percent": 2.9724297143217786
+    },
+    {
+        "timestamp": "2025-09-21T20:03:33.432784",
+        "cpu_usage": 0.5,
+        "memory_usage": 41.9,
+        "network_io": 395593303,
+        "active_ue_count": 0,
+        "throughput_mbps": 131.66559968000496,
+        "latency_ms": 13.227514040707183,
+        "packet_loss_percent": 4.351114923107323
+    },
+    {
+        "timestamp": "2025-09-21T20:03:54.983033",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.0,
+        "network_io": 395664400,
+        "active_ue_count": 0,
+        "throughput_mbps": 65.60802741112707,
+        "latency_ms": 9.79877230416118,
+        "packet_loss_percent": 4.201033713016037
+    },
+    {
+        "timestamp": "2025-09-21T20:04:16.613074",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.0,
+        "network_io": 395733945,
+        "active_ue_count": 0,
+        "throughput_mbps": 138.5490639298723,
+        "latency_ms": 13.921968488052707,
+        "packet_loss_percent": 3.507162211391879
+    },
+    {
+        "timestamp": "2025-09-21T20:04:38.284976",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.0,
+        "network_io": 395802552,
+        "active_ue_count": 0,
+        "throughput_mbps": 195.29351478630116,
+        "latency_ms": 2.336004232975638,
+        "packet_loss_percent": 2.991007439091484
+    },
+    {
+        "timestamp": "2025-09-21T20:05:04.863839",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.1,
+        "network_io": 395880449,
+        "active_ue_count": 0,
+        "throughput_mbps": 34372.0,
+        "latency_ms": 3.167634247858489,
+        "packet_loss_percent": 0.4807408431152349
+    },
+    {
+        "timestamp": "2025-09-21T20:05:31.421821",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.0,
+        "network_io": 395969246,
+        "active_ue_count": 0,
+        "throughput_mbps": 36208.0,
+        "latency_ms": 12.059255861760306,
+        "packet_loss_percent": 4.428647702323491
+    },
+    {
+        "timestamp": "2025-09-21T20:05:58.036010",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.0,
+        "network_io": 396066069,
+        "active_ue_count": 0,
+        "throughput_mbps": 36636.0,
+        "latency_ms": 4.685327035542647,
+        "packet_loss_percent": 2.883366760661331
+    },
+    {
+        "timestamp": "2025-09-21T20:06:22.656602",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.0,
+        "network_io": 396155887,
+        "active_ue_count": 0,
+        "throughput_mbps": 39459.0,
+        "latency_ms": 8.500237644374188,
+        "packet_loss_percent": 3.356965494677353
+    },
+    {
+        "timestamp": "2025-09-21T20:06:49.357366",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.1,
+        "network_io": 396256151,
+        "active_ue_count": 0,
+        "throughput_mbps": 41093.0,
+        "latency_ms": 12.941265954133408,
+        "packet_loss_percent": 4.050187206014629
+    },
+    {
+        "timestamp": "2025-09-21T20:07:46.555996",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.4,
+        "network_io": 396452455,
+        "active_ue_count": 0,
+        "throughput_mbps": 29006.0,
+        "latency_ms": 10.801803741321436,
+        "packet_loss_percent": 3.796041667239685
+    },
+    {
+        "timestamp": "2025-09-21T20:08:13.236827",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.5,
+        "network_io": 396539853,
+        "active_ue_count": 0,
+        "throughput_mbps": 32255.0,
+        "latency_ms": 4.282777124389495,
+        "packet_loss_percent": 2.786487724187859
+    },
+    {
+        "timestamp": "2025-09-21T20:08:39.777966",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.5,
+        "network_io": 396637068,
+        "active_ue_count": 0,
+        "throughput_mbps": 29140.0,
+        "latency_ms": 8.791151054693948,
+        "packet_loss_percent": 2.1244414304781385
+    },
+    {
+        "timestamp": "2025-09-21T20:09:06.332944",
+        "cpu_usage": 1.0,
+        "memory_usage": 42.5,
+        "network_io": 396721360,
+        "active_ue_count": 0,
+        "throughput_mbps": 34177.0,
+        "latency_ms": 17.457218219163888,
+        "packet_loss_percent": 0.048597458462134036
+    },
+    {
+        "timestamp": "2025-09-21T20:09:32.918022",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.5,
+        "network_io": 396808455,
+        "active_ue_count": 0,
+        "throughput_mbps": 34488.0,
+        "latency_ms": 2.2759195340337715,
+        "packet_loss_percent": 0.29366691423774516
+    },
+    {
+        "timestamp": "2025-09-21T20:09:59.457987",
+        "cpu_usage": 0.5,
+        "memory_usage": 42.5,
+        "network_io": 396903217,
+        "active_ue_count": 0,
+        "throughput_mbps": 32150.0,
+        "latency_ms": 7.445155495442128,
+        "packet_loss_percent": 3.1846324727739668
+    },
+    {
+        "timestamp": "2025-09-21T20:10:26.041191",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.5,
+        "network_io": 396985042,
+        "active_ue_count": 0,
+        "throughput_mbps": 35561.0,
+        "latency_ms": 8.112655890418537,
+        "packet_loss_percent": 0.2921516473625563
+    },
+    {
+        "timestamp": "2025-09-21T20:10:52.573795",
+        "cpu_usage": 0.0,
+        "memory_usage": 42.5,
+        "network_io": 397074349,
+        "active_ue_count": 0,
+        "throughput_mbps": 32004.0,
+        "latency_ms": 8.973740779667763,
+        "packet_loss_percent": 2.6343398523510264
+    },
+    {
+        "timestamp": "2025-09-21T20:11:19.414464",
+        "cpu_usage": 1.0,
+        "memory_usage": 42.5,
+        "network_io": 397170924,
+        "active_ue_count": 0,
+        "throughput_mbps": 19663.0,
+        "latency_ms": 4.291567604422431,
+        "packet_loss_percent": 4.2029511796747006
+    },
+    {
+        "timestamp": "2025-09-21T20:11:46.285135",
+        "cpu_usage": 2.0,
+        "memory_usage": 42.6,
+        "network_io": 397253968,
+        "active_ue_count": 0,
+        "throughput_mbps": 17661.0,
+        "latency_ms": 12.537732972424203,
+        "packet_loss_percent": 3.5299039846124582
+    },
+    {
+        "timestamp": "2025-09-21T20:12:13.121492",
+        "cpu_usage": 2.7,
+        "memory_usage": 42.5,
+        "network_io": 397342992,
+        "active_ue_count": 0,
+        "throughput_mbps": 18755.0,
+        "latency_ms": 7.051370063090393,
+        "packet_loss_percent": 2.677145429921035
+    },
+    {
+        "timestamp": "2025-09-21T20:12:40.090156",
+        "cpu_usage": 1.5,
+        "memory_usage": 42.5,
+        "network_io": 397441085,
+        "active_ue_count": 0,
+        "throughput_mbps": 17701.0,
+        "latency_ms": 13.713386260428322,
+        "packet_loss_percent": 3.5634577550389714
+    },
+    {
+        "timestamp": "2025-09-21T20:13:05.035974",
+        "cpu_usage": 1.5,
+        "memory_usage": 42.4,
+        "network_io": 397541504,
+        "active_ue_count": 0,
+        "throughput_mbps": 18821.0,
+        "latency_ms": 17.44272946543382,
+        "packet_loss_percent": 3.4758164305581882
+    },
+    {
+        "timestamp": "2025-09-21T20:13:32.103062",
+        "cpu_usage": 1.5,
+        "memory_usage": 42.5,
+        "network_io": 397630768,
+        "active_ue_count": 0,
+        "throughput_mbps": 17889.0,
+        "latency_ms": 5.310472304401504,
+        "packet_loss_percent": 1.513043556389806
+    },
+    {
+        "timestamp": "2025-09-21T20:13:59.272092",
+        "cpu_usage": 1.0,
+        "memory_usage": 42.6,
+        "network_io": 397727032,
+        "active_ue_count": 0,
+        "throughput_mbps": 13825.0,
+        "latency_ms": 19.81033491571604,
+        "packet_loss_percent": 1.26275836469889
+    },
+    {
+        "timestamp": "2025-09-21T20:14:26.169642",
+        "cpu_usage": 1.0,
+        "memory_usage": 42.6,
+        "network_io": 397809565,
+        "active_ue_count": 0,
+        "throughput_mbps": 21349.0,
+        "latency_ms": 3.247931954775976,
+        "packet_loss_percent": 2.5825588112072024
+    },
+    {
+        "timestamp": "2025-09-21T20:14:53.130504",
+        "cpu_usage": 7.4,
+        "memory_usage": 42.5,
+        "network_io": 397900102,
+        "active_ue_count": 0,
+        "throughput_mbps": 17732.0,
+        "latency_ms": 14.780909840892638,
+        "packet_loss_percent": 0.44917253411090874
+    },
+    {
+        "timestamp": "2025-09-21T20:15:02.128689",
+        "cpu_usage": 2.0,
+        "memory_usage": 44.9,
+        "network_io": 397930972,
+        "active_ue_count": 0,
+        "throughput_mbps": 17103.0,
+        "latency_ms": 1.3087375269657473,
+        "packet_loss_percent": 1.3830668977421494
+    },
+    {
+        "timestamp": "2025-09-21T20:15:16.007772",
+        "cpu_usage": 6.3,
+        "memory_usage": 45.0,
+        "network_io": 398006081,
+        "active_ue_count": 0,
+        "throughput_mbps": 72.4082737970052,
+        "latency_ms": 15.565083964723353,
+        "packet_loss_percent": 2.3041234267456905
+    },
+    {
+        "timestamp": "2025-09-21T20:15:20.084799",
+        "cpu_usage": 1.5,
+        "memory_usage": 44.9,
+        "network_io": 398005439,
+        "active_ue_count": 0,
+        "throughput_mbps": 14945.0,
+        "latency_ms": 16.043429177703523,
+        "packet_loss_percent": 3.034585078828118
+    },
+    {
+        "timestamp": "2025-09-21T20:15:34.843564",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.0,
+        "network_io": 398058283,
+        "active_ue_count": 0,
+        "throughput_mbps": 12384.0,
+        "latency_ms": 12.460913107088516,
+        "packet_loss_percent": 4.1246718447504795
+    },
+    {
+        "timestamp": "2025-09-21T20:15:47.063822",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.0,
+        "network_io": 398102418,
+        "active_ue_count": 0,
+        "throughput_mbps": 13248.0,
+        "latency_ms": 16.21183913842218,
+        "packet_loss_percent": 1.9838790301584979
+    },
+    {
+        "timestamp": "2025-09-21T20:15:53.785610",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.0,
+        "network_io": 398122880,
+        "active_ue_count": 0,
+        "throughput_mbps": 15139.0,
+        "latency_ms": 3.1531702661711902,
+        "packet_loss_percent": 2.5059286002087138
+    },
+    {
+        "timestamp": "2025-09-21T20:16:09.798638",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.9,
+        "network_io": 398200348,
+        "active_ue_count": 0,
+        "throughput_mbps": 128.38580707066964,
+        "latency_ms": 10.964012381652635,
+        "packet_loss_percent": 2.499678229235347
+    },
+    {
+        "timestamp": "2025-09-21T20:16:12.841120",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.9,
+        "network_io": 398199074,
+        "active_ue_count": 0,
+        "throughput_mbps": 7907.0,
+        "latency_ms": 11.452800294787526,
+        "packet_loss_percent": 0.3816351712914695
+    },
+    {
+        "timestamp": "2025-09-21T20:16:31.792998",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.0,
+        "network_io": 398287340,
+        "active_ue_count": 0,
+        "throughput_mbps": 185.44176285427042,
+        "latency_ms": 8.816385528415227,
+        "packet_loss_percent": 4.783098804538397
+    },
+    {
+        "timestamp": "2025-09-21T20:16:31.844227",
+        "cpu_usage": 2.1,
+        "memory_usage": 44.9,
+        "network_io": 398276193,
+        "active_ue_count": 0,
+        "throughput_mbps": 16745.0,
+        "latency_ms": 4.078519850821514,
+        "packet_loss_percent": 3.8054946266332874
+    },
+    {
+        "timestamp": "2025-09-21T20:16:50.692682",
+        "cpu_usage": 0.5,
+        "memory_usage": 45.0,
+        "network_io": 398352828,
+        "active_ue_count": 0,
+        "throughput_mbps": 15791.0,
+        "latency_ms": 7.281663151393921,
+        "packet_loss_percent": 0.06330510034417036
+    },
+    {
+        "timestamp": "2025-09-21T20:16:58.823496",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.0,
+        "network_io": 398383851,
+        "active_ue_count": 0,
+        "throughput_mbps": 21590.0,
+        "latency_ms": 1.8643472897988032,
+        "packet_loss_percent": 3.805294227880802
+    },
+    {
+        "timestamp": "2025-09-21T20:17:09.521339",
+        "cpu_usage": 7.6,
+        "memory_usage": 44.9,
+        "network_io": 398428320,
+        "active_ue_count": 0,
+        "throughput_mbps": 21338.0,
+        "latency_ms": 10.420230163364206,
+        "packet_loss_percent": 3.518856292478719
+    },
+    {
+        "timestamp": "2025-09-21T20:17:24.045282",
+        "cpu_usage": 21.1,
+        "memory_usage": 44.7,
+        "network_io": 398502439,
+        "active_ue_count": 0,
+        "throughput_mbps": 128.4408201218606,
+        "latency_ms": 15.153791420614448,
+        "packet_loss_percent": 2.0498095410707347
+    },
+    {
+        "timestamp": "2025-09-21T20:17:25.734671",
+        "cpu_usage": 9.5,
+        "memory_usage": 45.0,
+        "network_io": 398485530,
+        "active_ue_count": 0,
+        "throughput_mbps": 11694.0,
+        "latency_ms": 1.8534966943594955,
+        "packet_loss_percent": 2.843178429557058
+    },
+    {
+        "timestamp": "2025-09-21T20:17:43.312990",
+        "cpu_usage": 3.0,
+        "memory_usage": 44.6,
+        "network_io": 398552140,
+        "active_ue_count": 0,
+        "throughput_mbps": 11006.0,
+        "latency_ms": 11.773961356542735,
+        "packet_loss_percent": 0.5463532710076341
+    },
+    {
+        "timestamp": "2025-09-21T20:17:52.931199",
+        "cpu_usage": 1.5,
+        "memory_usage": 44.7,
+        "network_io": 398582683,
+        "active_ue_count": 0,
+        "throughput_mbps": 8167.0,
+        "latency_ms": 19.164535849571195,
+        "packet_loss_percent": 2.182163942616407
+    },
+    {
+        "timestamp": "2025-09-21T20:18:02.768979",
+        "cpu_usage": 2.6,
+        "memory_usage": 44.7,
+        "network_io": 398621168,
+        "active_ue_count": 0,
+        "throughput_mbps": 6728.0,
+        "latency_ms": 6.346372665785397,
+        "packet_loss_percent": 4.806459292007675
+    },
+    {
+        "timestamp": "2025-09-21T20:18:20.268082",
+        "cpu_usage": 5.6,
+        "memory_usage": 44.7,
+        "network_io": 398728740,
+        "active_ue_count": 0,
+        "throughput_mbps": 30.61538714176812,
+        "latency_ms": 11.798517749765729,
+        "packet_loss_percent": 1.8544132373313282
+    },
+    {
+        "timestamp": "2025-09-21T20:18:25.325109",
+        "cpu_usage": 0.5,
+        "memory_usage": 44.7,
+        "network_io": 398728382,
+        "active_ue_count": 0,
+        "throughput_mbps": 3452.0,
+        "latency_ms": 14.393218273997462,
+        "packet_loss_percent": 3.524957875029285
+    },
+    {
+        "timestamp": "2025-09-21T20:18:40.164056",
+        "cpu_usage": 3.1,
+        "memory_usage": 44.7,
+        "network_io": 398802496,
+        "active_ue_count": 0,
+        "throughput_mbps": 12278.0,
+        "latency_ms": 19.243451249479136,
+        "packet_loss_percent": 0.9322223158244647
+    },
+    {
+        "timestamp": "2025-09-21T20:18:52.212037",
+        "cpu_usage": 2.0,
+        "memory_usage": 44.6,
+        "network_io": 398849653,
+        "active_ue_count": 0,
+        "throughput_mbps": 12438.0,
+        "latency_ms": 12.005880252503452,
+        "packet_loss_percent": 4.29358624704137
+    },
+    {
+        "timestamp": "2025-09-21T20:18:59.146360",
+        "cpu_usage": 2.0,
+        "memory_usage": 44.6,
+        "network_io": 398879523,
+        "active_ue_count": 0,
+        "throughput_mbps": 15874.0,
+        "latency_ms": 4.154320084024169,
+        "packet_loss_percent": 1.459285406925908
+    },
+    {
+        "timestamp": "2025-09-21T20:19:14.545844",
+        "cpu_usage": 6.7,
+        "memory_usage": 44.7,
+        "network_io": 398955519,
+        "active_ue_count": 0,
+        "throughput_mbps": 174.382985427638,
+        "latency_ms": 11.329136073908009,
+        "packet_loss_percent": 1.870015149284191
+    },
+    {
+        "timestamp": "2025-09-21T20:19:18.325727",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.7,
+        "network_io": 398953563,
+        "active_ue_count": 0,
+        "throughput_mbps": 13556.0,
+        "latency_ms": 6.572779639928242,
+        "packet_loss_percent": 2.6718596973414748
+    },
+    {
+        "timestamp": "2025-09-21T20:19:37.042329",
+        "cpu_usage": 1.0,
+        "memory_usage": 44.9,
+        "network_io": 399036788,
+        "active_ue_count": 0,
+        "throughput_mbps": 166.3739598695213,
+        "latency_ms": 5.604383063443947,
+        "packet_loss_percent": 4.347754794419697
+    },
+    {
+        "timestamp": "2025-09-21T20:19:37.795722",
+        "cpu_usage": 2.6,
+        "memory_usage": 44.7,
+        "network_io": 399030170,
+        "active_ue_count": 0,
+        "throughput_mbps": 12705.0,
+        "latency_ms": 2.60319995340263,
+        "packet_loss_percent": 3.7694392088401063
+    },
+    {
+        "timestamp": "2025-09-21T20:20:03.695186",
+        "cpu_usage": 2.1,
+        "memory_usage": 45.7,
+        "network_io": 399293300,
+        "active_ue_count": 0,
+        "throughput_mbps": 28060.0,
+        "latency_ms": 10.165912134275962,
+        "packet_loss_percent": 3.79551831615157
+    },
+    {
+        "timestamp": "2025-09-21T20:20:25.473011",
+        "cpu_usage": 1.0,
+        "memory_usage": 45.7,
+        "network_io": 399389141,
+        "active_ue_count": 0,
+        "throughput_mbps": 133.28553751786572,
+        "latency_ms": 5.26378233061951,
+        "packet_loss_percent": 2.950628317887807
+    },
+    {
+        "timestamp": "2025-09-21T20:20:26.611340",
+        "cpu_usage": 0.0,
+        "memory_usage": 45.7,
+        "network_io": 399374693,
+        "active_ue_count": 0,
+        "throughput_mbps": 29816.0,
+        "latency_ms": 5.208435162872636,
+        "packet_loss_percent": 0.3074157546855738
+    },
+    {
+        "timestamp": "2025-09-21T20:20:52.579729",
+        "cpu_usage": 1.5,
+        "memory_usage": 45.2,
+        "network_io": 399638881,
+        "active_ue_count": 0,
+        "throughput_mbps": 25084.0,
+        "latency_ms": 2.0367826800206084,
+        "packet_loss_percent": 0.2310057380038516
+    },
+    {
+        "timestamp": "2025-09-21T20:21:13.860412",
+        "cpu_usage": 8.4,
+        "memory_usage": 44.5,
+        "network_io": 399713156,
+        "active_ue_count": 0,
+        "throughput_mbps": 23869.0,
+        "latency_ms": 6.2165510387532406,
+        "packet_loss_percent": 0.021250387008256433
+    },
+    {
+        "timestamp": "2025-09-21T20:21:56.759696",
+        "cpu_usage": 100.0,
+        "memory_usage": 91.7,
+        "network_io": 461268208,
+        "active_ue_count": 0,
+        "throughput_mbps": 162.79476519879145,
+        "latency_ms": 19.402269559501157,
+        "packet_loss_percent": 3.5957948456525264
+    }
+]
